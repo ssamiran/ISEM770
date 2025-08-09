@@ -1,0 +1,290 @@
+{
+  "evaluation_dataset": {
+    "description": "Comprehensive evaluation dataset for skincare marketing RAG system with 30 questions covering brand positioning, digital marketing, campaign execution, and performance analytics",
+    "total_questions": 30,
+    "documents_covered": [
+      "Brand Positioning & Target Audience Analysis",
+      "Digital Marketing & Content Strategy", 
+      "Campaign Execution & Performance Analytics",
+      "Skincare Social Media Marketing Guide"
+    ],
+    "question_categories": {
+      "brand_positioning": 8,
+      "digital_marketing": 8,
+      "campaign_execution": 7,
+      "social_media": 7
+    },
+    "questions": [
+      {
+        "id": 1,
+        "category": "brand_positioning",
+        "question": "What is LuminaCare's brand tagline?",
+        "ground_truth": "Science Meets Self-Care",
+        "document_source": "Document 1: Brand Positioning & Target Audience Analysis",
+        "difficulty": "easy",
+        "answer_type": "factual"
+      },
+      {
+        "id": 2,
+        "category": "brand_positioning",
+        "question": "What are the five brand pillars of LuminaCare?",
+        "ground_truth": "The five brand pillars are: 1) Scientific Innovation - Evidence-based formulations with clinical testing, 2) Authentic Beauty - Celebrating real skin, real people, real results, 3) Sustainability - Eco-conscious packaging and ethically sourced ingredients, 4) Inclusivity - Products designed for all skin types, tones, and concerns, 5) Education - Empowering consumers with knowledge about skincare science.",
+        "document_source": "Document 1: Brand Positioning & Target Audience Analysis",
+        "difficulty": "medium",
+        "answer_type": "factual_list"
+      },
+      {
+        "id": 3,
+        "category": "brand_positioning",
+        "question": "Who is the primary target persona and what are their key demographics?",
+        "ground_truth": "The primary persona is 'The Conscious Beauty Enthusiast' aged 25-35 years old, with an income of $45,000-$85,000 annually, college-educated, living in urban and suburban areas, and 75% female, 25% male.",
+        "document_source": "Document 1: Brand Positioning & Target Audience Analysis",
+        "difficulty": "medium",
+        "answer_type": "factual_detailed"
+      },
+      {
+        "id": 4,
+        "category": "brand_positioning",
+        "question": "What is LuminaCare's unique value proposition?",
+        "ground_truth": "LuminaCare combines dermatologist-approved ingredients with accessible price points, offering professional-grade skincare without the luxury markup. Their transparent approach to ingredient sourcing and formulation processes sets them apart in a market saturated with marketing gimmicks.",
+        "document_source": "Document 1: Brand Positioning & Target Audience Analysis",
+        "difficulty": "medium",
+        "answer_type": "conceptual"
+      },
+      {
+        "id": 5,
+        "category": "brand_positioning",
+        "question": "What are the main pain points of the primary target persona?",
+        "ground_truth": "The main pain points are: Information overload about skincare ingredients, difficulty finding products for specific skin concerns, concern about product safety and efficacy, budget constraints for premium skincare, and lack of personalized recommendations.",
+        "document_source": "Document 1: Brand Positioning & Target Audience Analysis",
+        "difficulty": "medium",
+        "answer_type": "factual_list"
+      },
+      {
+        "id": 6,
+        "category": "brand_positioning",
+        "question": "How does the secondary persona 'Skincare Minimalist' differ from the primary persona?",
+        "ground_truth": "The Skincare Minimalist is younger (22-28 years old), has lower income ($35,000-$55,000), prefers 3-5 step routines vs complex routines, is more budget-conscious, seeks simplicity and efficiency, and has a higher male percentage (40% vs 25%).",
+        "document_source": "Document 1: Brand Positioning & Target Audience Analysis",
+        "difficulty": "hard",
+        "answer_type": "comparative"
+      },
+      {
+        "id": 7,
+        "category": "brand_positioning",
+        "question": "What are the key competitive advantages mentioned for LuminaCare?",
+        "ground_truth": "The competitive advantages include: transparent ingredient sourcing and manufacturing, personalized product recommendations through AI, educational content and community building, sustainable packaging innovations, and dermatologist partnerships and clinical studies.",
+        "document_source": "Document 1: Brand Positioning & Target Audience Analysis",
+        "difficulty": "medium",
+        "answer_type": "factual_list"
+      },
+      {
+        "id": 8,
+        "category": "brand_positioning",
+        "question": "What is the brand voice and tone strategy for different platforms?",
+        "ground_truth": "The brand voice is knowledgeable yet approachable, honest and transparent, encouraging and supportive, inclusive and welcoming, and science-backed but not intimidating. Tone varies by platform: Instagram (inspiring and aspirational), TikTok (playful and educational), Email (personal and informative), Website (professional and trustworthy), Customer Service (empathetic and solution-focused).",
+        "document_source": "Document 1: Brand Positioning & Target Audience Analysis",
+        "difficulty": "hard",
+        "answer_type": "strategic"
+      },
+      {
+        "id": 9,
+        "category": "digital_marketing",
+        "question": "What percentage of Instagram content should be educational according to the strategy?",
+        "ground_truth": "40% of Instagram content should be educational, including ingredient spotlights with scientific explanations, skincare routine tutorials, myth-busting posts, expert interviews, and infographics explaining skin biology and product benefits.",
+        "document_source": "Document 2: Digital Marketing & Content Strategy",
+        "difficulty": "easy",
+        "answer_type": "factual"
+      },
+      {
+        "id": 10,
+        "category": "digital_marketing",
+        "question": "Which three platforms are prioritized for skincare marketing and why?",
+        "ground_truth": "The three priority platforms are Instagram (aesthetic grid perfect for product photos, Stories and Reels for education, social shopping features), TikTok (popular with Gen Z, trend-driven, 'skinfluencers' dominate), and YouTube (ideal for long-form educational content, high search intent, thought leadership building).",
+        "document_source": "Document 2: Digital Marketing & Content Strategy",
+        "difficulty": "medium",
+        "answer_type": "factual_detailed"
+      },
+      {
+        "id": 11,
+        "category": "digital_marketing",
+        "question": "What is the content distribution strategy for Instagram throughout the week?",
+        "ground_truth": "Monday: Myth Monday (debunking skincare myths), Tuesday: Transformation Tuesday (customer success stories), Wednesday: Ingredient Wednesday (deep dives into key ingredients), Thursday: Tutorial Thursday (how-to content and tips), Friday: Feature Friday (product spotlights), Saturday: Science Saturday (research-backed facts), Sunday: Self-Care Sunday (wellness and mindfulness content).",
+        "document_source": "Document 2: Digital Marketing & Content Strategy",
+        "difficulty": "medium",
+        "answer_type": "factual_structured"
+      },
+      {
+        "id": 12,
+        "category": "digital_marketing",
+        "question": "How is the influencer marketing budget allocated across different tiers?",
+        "ground_truth": "Nano-influencers (1K-10K followers): 40% of budget, Micro-influencers (10K-100K followers): 35% of budget, Mid-tier influencers (100K-1M followers): 20% of budget, Macro-influencers/Celebrities (1M+ followers): 5% of budget.",
+        "document_source": "Document 2: Digital Marketing & Content Strategy",
+        "difficulty": "medium",
+        "answer_type": "factual_detailed"
+      },
+      {
+        "id": 13,
+        "category": "digital_marketing",
+        "question": "What are the key blog content categories and their percentages?",
+        "ground_truth": "Educational content: 50% (ingredient guides, skincare routines, scientific research), Product-focused content: 25% (product information, ingredient spotlights, success stories), Lifestyle and wellness: 25% (self-care practices, sustainable beauty, nutrition relationships).",
+        "document_source": "Document 2: Digital Marketing & Content Strategy",
+        "difficulty": "medium",
+        "answer_type": "factual_structured"
+      },
+      {
+        "id": 14,
+        "category": "digital_marketing",
+        "question": "What types of automated email campaigns are recommended?",
+        "ground_truth": "Welcome Series (5 emails over 2 weeks), Educational Newsletter (weekly), Product Launch Campaigns, and Behavioral Trigger Emails (cart abandonment, post-purchase follow-up, replenishment reminders, birthday offers, win-back campaigns).",
+        "document_source": "Document 2: Digital Marketing & Content Strategy",
+        "difficulty": "medium",
+        "answer_type": "factual_list"
+      },
+      {
+        "id": 15,
+        "category": "digital_marketing",
+        "question": "What are the main customer segmentation criteria for email marketing?",
+        "ground_truth": "The segmentation criteria include: skin type and concerns, purchase history and product preferences, engagement level and email activity, geographic location and climate considerations, and age group and demographic information.",
+        "document_source": "Document 2: Digital Marketing & Content Strategy",
+        "difficulty": "medium",
+        "answer_type": "factual_list"
+      },
+      {
+        "id": 16,
+        "category": "digital_marketing",
+        "question": "How should Google Ads budget be distributed across campaign types?",
+        "ground_truth": "Search Campaigns: 60% of budget (high-intent keywords, product-specific searches), Shopping Campaigns: 25% of budget (product showcase ads with images and pricing), Display Campaigns: 15% of budget (retargeting, beauty website placements, video ads).",
+        "document_source": "Document 2: Digital Marketing & Content Strategy",
+        "difficulty": "medium",
+        "answer_type": "factual_structured"
+      },
+      {
+        "id": 17,
+        "category": "campaign_execution",
+        "question": "What is the duration and main focus of the 'Real Skin, Real Results' campaign?",
+        "ground_truth": "The 'Real Skin, Real Results' campaign is a 12-week integrated marketing campaign showcasing authentic customer transformations while educating audiences about skincare science. It combines user-generated content, expert education, and community building to establish brand credibility and drive conversions.",
+        "document_source": "Document 3: Campaign Execution & Performance Analytics",
+        "difficulty": "easy",
+        "answer_type": "factual"
+      },
+      {
+        "id": 18,
+        "category": "campaign_execution",
+        "question": "What are the three phases of the 'Real Skin, Real Results' campaign and their timeframes?",
+        "ground_truth": "Phase 1: Foundation Building (Weeks 1-3) - 'Setting the Science Straight', Phase 2: Transformation Showcase (Weeks 4-8) - 'Your Journey, Your Results', Phase 3: Community Building (Weeks 9-12) - 'Join the Glow Community'.",
+        "document_source": "Document 3: Campaign Execution & Performance Analytics",
+        "difficulty": "medium",
+        "answer_type": "factual_structured"
+      },
+      {
+        "id": 19,
+        "category": "campaign_execution",
+        "question": "What are the performance targets for the Spring 'Renewal Reset' campaign?",
+        "ground_truth": "The Spring campaign targets include: 20% increase in SPF product sales, 15% boost in email engagement rates, 5,000 new social media followers, and 30% increase in blog traffic for seasonal content.",
+        "document_source": "Document 3: Campaign Execution & Performance Analytics",
+        "difficulty": "medium",
+        "answer_type": "factual_list"
+      },
+      {
+        "id": 20,
+        "category": "campaign_execution",
+        "question": "How is the annual marketing budget of $1M distributed across categories?",
+        "ground_truth": "Digital Advertising: 40% ($400,000), Content Creation: 25% ($250,000), Influencer Partnerships: 20% ($200,000), Tools and Technology: 10% ($100,000), Events and PR: 5% ($50,000).",
+        "document_source": "Document 3: Campaign Execution & Performance Analytics",
+        "difficulty": "medium",
+        "answer_type": "factual_structured"
+      },
+      {
+        "id": 21,
+        "category": "campaign_execution",
+        "question": "What are the target KPIs for brand awareness metrics?",
+        "ground_truth": "Unaided brand recall surveys (target: 15% within target demographic), Social media brand mention volume (target: 5,000 monthly mentions), Website direct traffic growth (target: 25% quarterly increase), Search volume for brand name (target: 50% increase annually), Share of voice in skincare category (target: 8% within 12 months).",
+        "document_source": "Document 3: Campaign Execution & Performance Analytics",
+        "difficulty": "hard",
+        "answer_type": "factual_detailed"
+      },
+      {
+        "id": 22,
+        "category": "campaign_execution",
+        "question": "What ROI targets are set for different marketing channels?",
+        "ground_truth": "Overall marketing ROI target: 5:1, Paid advertising ROAS target: 4:1, Email marketing ROI target: 40:1, Influencer partnership ROI target: 6:1, Content marketing ROI target: 3:1.",
+        "document_source": "Document 3: Campaign Execution & Performance Analytics",
+        "difficulty": "medium",
+        "answer_type": "factual_structured"
+      },
+      {
+        "id": 23,
+        "category": "campaign_execution",
+        "question": "What are the three tiers of crisis response protocols?",
+        "ground_truth": "Tier 1 Response (Minor Issues): Individual customer concerns, standard customer service protocols, social media community management. Tier 2 Response (Moderate Concerns): Cross-platform communication coordination, influencer notification, enhanced customer support. Tier 3 Response (Major Crisis): Executive leadership communication, legal consultation, media relations, product safety investigations.",
+        "document_source": "Document 3: Campaign Execution & Performance Analytics",
+        "difficulty": "hard",
+        "answer_type": "factual_structured"
+      },
+      {
+        "id": 24,
+        "category": "social_media",
+        "question": "According to the social media guide, what percentage of beauty professionals use Instagram as their primary platform?",
+        "ground_truth": "85% of beauty professionals claim Instagram is their go-to social media platform.",
+        "document_source": "Skincare Social Media Marketing Guide",
+        "difficulty": "easy",
+        "answer_type": "factual"
+      },
+      {
+        "id": 25,
+        "category": "social_media",
+        "question": "What are the five types of skincare social media content that work for any brand?",
+        "ground_truth": "1. Before and After Content, 2. Ingredient Explainers, 3. Product Reviews, 4. How-tos and Tutorials, 5. Challenges and Giveaways.",
+        "document_source": "Skincare Social Media Marketing Guide",
+        "difficulty": "medium",
+        "answer_type": "factual_list"
+      },
+      {
+        "id": 26,
+        "category": "social_media",
+        "question": "Why are Instagram Reels particularly effective for skincare brands?",
+        "ground_truth": "Reels are effective because they are a prime format for bite-sized tutorials that keep viewers engaged, creators and customers rely on Reels to find skincare products and beauty trends (20% of all Instagram activity involves Reels), and the Instagram algorithm prioritizes them for reach and engagement.",
+        "document_source": "Skincare Social Media Marketing Guide",
+        "difficulty": "medium",
+        "answer_type": "conceptual"
+      },
+      {
+        "id": 27,
+        "category": "social_media",
+        "question": "What percentage of TikTokers are influenced to shop even when they weren't initially looking to purchase?",
+        "ground_truth": "67% of TikTokers are influenced to shop even when they weren't looking to make a purchase.",
+        "document_source": "Skincare Social Media Marketing Guide",
+        "difficulty": "easy",
+        "answer_type": "factual"
+      },
+      {
+        "id": 28,
+        "category": "social_media",
+        "question": "How much did beauty hashtag usage grow on TikTok according to the guide?",
+        "ground_truth": "Beauty hashtag usage grew by 186% on TikTok last year.",
+        "document_source": "Skincare Social Media Marketing Guide",
+        "difficulty": "easy",
+        "answer_type": "factual"
+      },
+      {
+        "id": 29,
+        "category": "social_media",
+        "question": "What are the key elements that make Instagram Stories effective for skincare brands?",
+        "ground_truth": "Instagram Stories are effective because of built-in interactive features: polls to drive discussions and learn about customer preferences, Q&As for meaningful one-on-one conversations with customers, and countdown timers to hype up time-sensitive announcements and product launches. Additionally, 57% of Instagram users enjoy being polled by brands.",
+        "document_source": "Skincare Social Media Marketing Guide",
+        "difficulty": "medium",
+        "answer_type": "factual_detailed"
+      },
+      {
+        "id": 30,
+        "category": "social_media",
+        "question": "What was the impact of sponsored YouTube content for skincare brands according to the Schick case study mentioned?",
+        "ground_truth": "The Schick skincare marketing case study showed a 229% lift in ad recall and 113% lift in purchase intent through sponsored influencer videos that resembled organic content on YouTube.",
+        "document_source": "Skincare Social Media Marketing Guide",
+        "difficulty": "medium",
+        "answer_type": "factual"
+      }
+    ]
+  }
+}

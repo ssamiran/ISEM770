@@ -1,0 +1,280 @@
+{
+  "evaluation_dataset": {
+    "description": "Auto-generated evaluation dataset from randomized video sections (multimodal).",
+    "total_questions": 30,
+    "video_source": "https://www.youtube.com/watch?v=4j2emMn7UaI",
+    "question_categories": {},
+    "questions": [
+      {
+        "question": "What does the chart at 10:39 illustrate about simple and compounding interest?",
+        "ground_truth": "The chart shows that compounding interest grows money faster than simple interest over 25 years.",
+        "category": "combined_multimodal",
+        "difficulty": "medium",
+        "answer_type": "descriptive",
+        "video_time_hint": "10:39",
+        "id": 1
+      },
+      {
+        "question": "What topic does the person likely discuss in the video at 00:59?",
+        "ground_truth": "Financial literacy and understanding money management.",
+        "category": "combined_multimodal",
+        "difficulty": "medium",
+        "answer_type": "text",
+        "video_time_hint": "00:59",
+        "id": 2
+      },
+      {
+        "question": "What budgeting rule is discussed to help manage monthly income?",
+        "ground_truth": "50-30-20 rule",
+        "category": "audio_content",
+        "difficulty": "easy",
+        "answer_type": "short_answer",
+        "video_time_hint": "03:39",
+        "id": 3
+      },
+      {
+        "question": "What is suggested as a strategy for making yourself more valuable in your job?",
+        "ground_truth": "Work harder than others, be first in and last out, and avoid distractions like texting.",
+        "category": "combined_multimodal",
+        "difficulty": "medium",
+        "answer_type": "text",
+        "video_time_hint": "01:39",
+        "id": 4
+      },
+      {
+        "question": "What budgeting rule suggests allocating 50% of income to fixed costs, 30% to debt/savings, and 20% to entertainment?",
+        "ground_truth": "50-30-20 rule",
+        "category": "combined_multimodal",
+        "difficulty": "easy",
+        "answer_type": "direct",
+        "video_time_hint": "03:39",
+        "id": 5
+      },
+      {
+        "question": "What is described as the first step towards financial literacy in the transcript?",
+        "ground_truth": "Layering of financial priorities in monthly cash flow planning.",
+        "category": "combined_multimodal",
+        "difficulty": "medium",
+        "answer_type": "text",
+        "video_time_hint": "04:19",
+        "id": 6
+      },
+      {
+        "question": "What financial concept illustrates how $100 can grow over time when a 5% interest is applied?",
+        "ground_truth": "Compounding interest",
+        "category": "combined_multimodal",
+        "difficulty": "easy",
+        "answer_type": "text",
+        "video_time_hint": "10:39",
+        "id": 7
+      },
+      {
+        "question": "What is a mutual fund?",
+        "ground_truth": "A managed portfolio of many different stocks.",
+        "category": "combined_multimodal",
+        "difficulty": "easy",
+        "answer_type": "text",
+        "video_time_hint": "07:19",
+        "id": 8
+      },
+      {
+        "question": "What is a common index that represents 500 major publicly traded U.S. companies?",
+        "ground_truth": "S&P 500",
+        "category": "audio_content",
+        "difficulty": "easy",
+        "answer_type": "text",
+        "video_time_hint": "08:19",
+        "id": 9
+      },
+      {
+        "question": "What financial advice is emphasized in the transcript regarding the use of credit cards?",
+        "ground_truth": "Avoiding credit card debt early on.",
+        "category": "combined_multimodal",
+        "difficulty": "easy",
+        "answer_type": "text",
+        "video_time_hint": "13:19",
+        "id": 10
+      },
+      {
+        "question": "What is described as the most powerful force in the universe related to financial planning?",
+        "ground_truth": "Compound interest",
+        "category": "audio_content",
+        "difficulty": "medium",
+        "answer_type": "text",
+        "video_time_hint": "08:19",
+        "id": 11
+      },
+      {
+        "question": "What is one emotional consequence of excessive debt mentioned in the transcript?",
+        "ground_truth": "Anxiety",
+        "category": "combined_multimodal",
+        "difficulty": "medium",
+        "answer_type": "text",
+        "video_time_hint": "13:39",
+        "id": 12
+      },
+      {
+        "question": "What is the difference in savings by age 65 when starting to save at age 25 versus age 50, assuming an annual saving of $2,000 with an 8% interest rate?",
+        "ground_truth": "$606,487 at age 25 vs $65,500 at age 50",
+        "category": "combined_multimodal",
+        "difficulty": "medium",
+        "answer_type": "direct",
+        "video_time_hint": "09:19",
+        "id": 13
+      },
+      {
+        "question": "What concept is emphasized as a key part of financial planning involving checking and savings accounts?",
+        "ground_truth": "Paying yourself first by automatically transferring from checking to savings.",
+        "category": "combined_multimodal",
+        "difficulty": "medium",
+        "answer_type": "short_answer",
+        "video_time_hint": "05:59",
+        "id": 14
+      },
+      {
+        "question": "What is the 50-30-20 rule mentioned in the video?",
+        "ground_truth": "50% of income for bills and housing, 30% for debt or savings, 20% for entertainment.",
+        "category": "combined_multimodal",
+        "difficulty": "medium",
+        "answer_type": "factual",
+        "video_time_hint": "03:39",
+        "id": 15
+      },
+      {
+        "question": "What financial challenge is mentioned as being significant for young people, according to the transcript?",
+        "ground_truth": "Avoidance of credit card debt.",
+        "category": "audio_content",
+        "difficulty": "medium",
+        "answer_type": "text",
+        "video_time_hint": "13:19",
+        "id": 16
+      },
+      {
+        "question": "What are the potential pitfalls of borrowing money for non-asset purchases?",
+        "ground_truth": "It can lead to financial anxiety and increased interest payments, with no assets to show for it.",
+        "category": "combined_multimodal",
+        "difficulty": "medium",
+        "answer_type": "explanatory",
+        "video_time_hint": "12:19",
+        "id": 17
+      },
+      {
+        "question": "What is the financial impact of starting to save for retirement at age 25 versus age 50?",
+        "ground_truth": "Starting at age 25 results in $606,487, while starting at age 50 results in $65,500, assuming $2,000 saved per year at 8% interest.",
+        "category": "combined_multimodal",
+        "difficulty": "medium",
+        "answer_type": "open-ended",
+        "video_time_hint": "09:19",
+        "id": 18
+      },
+      {
+        "question": "What is considered the starting point for financial literacy?",
+        "ground_truth": "Income, meaning the money you have coming in.",
+        "category": "combined_multimodal",
+        "difficulty": "medium",
+        "answer_type": "text",
+        "video_time_hint": "01:19",
+        "id": 19
+      },
+      {
+        "question": "What is the advice given for handling unexpected expenditures?",
+        "ground_truth": "Save regularly and set up an automatic savings transfer.",
+        "category": "combined_multimodal",
+        "difficulty": "medium",
+        "answer_type": "text",
+        "video_time_hint": "05:19",
+        "id": 20
+      },
+      {
+        "question": "What financial topics are considered essential for financial literacy according to the discussion?",
+        "ground_truth": "Budgeting, understanding debt, credit card and mortgage debt, car payments, money management.",
+        "category": "combined_multimodal",
+        "difficulty": "medium",
+        "answer_type": "list",
+        "video_time_hint": "00:59",
+        "id": 21
+      },
+      {
+        "question": "What does compounding interest mean in financial terms?",
+        "ground_truth": "Compounding interest means that interest is applied to the new total each year, not just the original amount.",
+        "category": "combined_multimodal",
+        "difficulty": "medium",
+        "answer_type": "text",
+        "video_time_hint": "10:39",
+        "id": 22
+      },
+      {
+        "question": "What concept explains the increase in value of $100 to $111 due to interest application over time?",
+        "ground_truth": "Compounding interest",
+        "category": "combined_multimodal",
+        "difficulty": "medium",
+        "answer_type": "text",
+        "video_time_hint": "10:39",
+        "id": 23
+      },
+      {
+        "question": "What is the first item on the Financial Literacy Checklist shown in the video?",
+        "ground_truth": "Maximize Earning Through a Budget",
+        "category": "combined_multimodal",
+        "difficulty": "easy",
+        "answer_type": "text",
+        "video_time_hint": "14:39",
+        "id": 24
+      },
+      {
+        "question": "What is one principle of financial literacy mentioned in the video?",
+        "ground_truth": "Maximize earning through a budget.",
+        "category": "combined_multimodal",
+        "difficulty": "easy",
+        "answer_type": "text",
+        "video_time_hint": "14:39",
+        "id": 25
+      },
+      {
+        "question": "What financial strategy is recommended to build up assets according to the video?",
+        "ground_truth": "Save to build up assets.",
+        "category": "combined_multimodal",
+        "difficulty": "easy",
+        "answer_type": "text",
+        "video_time_hint": "05:59",
+        "id": 26
+      },
+      {
+        "question": "What does the graph at 09:39 compare in terms of rate of return?",
+        "ground_truth": "The graph compares a 3% rate of return to a 7% rate of return over 23 years.",
+        "category": "combined_multimodal",
+        "difficulty": "easy",
+        "answer_type": "text",
+        "video_time_hint": "09:39",
+        "id": 27
+      },
+      {
+        "question": "What is the first step towards financial literacy according to the video?",
+        "ground_truth": "Maximize earning through a budget.",
+        "category": "combined_multimodal",
+        "difficulty": "medium",
+        "answer_type": "text",
+        "video_time_hint": "04:39",
+        "id": 28
+      },
+      {
+        "question": "What is the initial step recommended for building assets according to the video?",
+        "ground_truth": "Start saving regularly.",
+        "category": "combined_multimodal",
+        "difficulty": "easy",
+        "answer_type": "text",
+        "video_time_hint": "04:59",
+        "id": 29
+      },
+      {
+        "question": "What is the key difference between mutual funds and index funds as mentioned in the video?",
+        "ground_truth": "Mutual funds are professionally managed portfolios of various stocks, while index funds are managed to match the performance of a specific group of companies.",
+        "category": "combined_multimodal",
+        "difficulty": "medium",
+        "answer_type": "text",
+        "video_time_hint": "07:39",
+        "id": 30
+      }
+    ]
+  }
+}

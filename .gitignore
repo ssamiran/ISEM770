@@ -1,0 +1,71 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+wheelhouse/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_save
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and coverage
+*.log
+logs/
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+
+# Type checking and caches
+.mypy_cache/
+.ruff_cache/
+.pytype/
+__pypackages__/
+.cache/
+
+# Streamlit
+.streamlit/
+
+# Node (if any)
+node_modules/
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+
+# Environment files
+.env
+.env.*
+*.env
+Week_4_class/all-rag-techniques/.env
+
+# Ignore nested repo
+Week_4_class/all-rag-techniques/
+
+# Ignore nested repo
+Week_4_class/all-rag-techniques/

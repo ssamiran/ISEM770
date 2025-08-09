@@ -1,0 +1,2364 @@
+{
+  "evaluation_metadata": {
+    "video_input": "https://www.youtube.com/watch?v=4j2emMn7UaI",
+    "total_questions": 30,
+    "evaluation_timestamp": "2025-08-08T21:47:33.457216",
+    "retrieval_k": 3,
+    "dataset_source": "/Users/spandansamiran/PycharmProjects/lambda_testing/HarrisburgAssignments/ISEM770/video_rag/video_generated_evaluation_dataset_20250808_211411.json",
+    "video_rag_config": {
+      "embedding_model": "text-embedding-3-small"
+    }
+  },
+  "individual_results": [
+    {
+      "question_id": 1,
+      "category": "combined_multimodal",
+      "difficulty": "medium",
+      "answer_type": "descriptive",
+      "video_time_hint": "10:39",
+      "question": "What does the chart at 10:39 illustrate about simple and compounding interest?",
+      "ground_truth": "The chart shows that compounding interest grows money faster than simple interest over 25 years.",
+      "rag_response": "The chart mentioned at 10:39 is actually described at timestamps 10:00 and 10:25. It illustrates the difference between simple and compounding interest. The graph shows a red line representing the growth of money over time, with the x-axis labeled \"Years\" ranging from 0 to 25 and the y-axis labeled \"Money.\" The red line indicates a gradual increase to $225 at 25 years, demonstrating the effect of simple interest. The visual context at 629.9 seconds further supports this by depicting a $100 bill at the start of the axis, highlighting the initial investment amount. The title \"Simple vs. Compounding Interest\" suggests a comparison between the two types of interest, although the specific growth pattern of compounding interest is not detailed in the visual description provided. The logo \"izzit\" is present in the bottom right corner of the frame.",
+      "sources_used": [
+        {
+          "content": "When you put time on your side, the leverage they get on that contribution to themselves  because of the time value of money is monumental.  And there's calculators that people can play with to go see, and they never believe the  results.  Simple interest would just work like this.  You have $100, you earn 5%, you now have $105.  And then you're going to make another 5% on that $100.  Now you have $110, the next year $115, the next year $120.  So that 5% is simply being applied to your original $100.\n\n[Visual at 629.9s]: The frame displays a graph comparing simple and compounding interest. The x-axis is labeled \"Years\" ranging from 0 to 25, and the y-axis is labeled \"Money.\" A red line represents the growth of money over time, showing a gradual increase to $225 at 25 years. A hundred-dollar bill is depicted at the start of the axis. The title at the top reads \"Simple vs. Compounding Interest,\" and the logo \"izzit\" is in the bottom right corner.",
+          "metadata": {
+            "end_time": 630,
+            "timestamp": "10:00",
+            "start_time": 600,
+            "duration": 30
+          },
+          "distance": 0.5807860493659973,
+          "timestamp": "10:00"
+        },
+        {
+          "content": "So that 5% is simply being applied to your original $100.  Compounding means that your $100 goes into $105 for the first year, but then 5% gets  applied to $105.  And let's say that number's $111, and then it gets applied to that.  So the numbers start to break apart from the original denominator of the money.  And so that's why compounding carries with it just a real special force mathematically.  I think that there is really no financial literacy when people don't understand time\n\n[Visual at 629.9s]: The frame displays a graph comparing simple and compounding interest. The x-axis is labeled \"Years\" ranging from 0 to 25, and the y-axis is labeled \"Money.\" A red line represents the growth of money over time, showing a gradual increase to $225 at 25 years. A hundred-dollar bill is depicted at the start of the axis. The title at the top reads \"Simple vs. Compounding Interest,\" and the logo \"izzit\" is in the bottom right corner.",
+          "metadata": {
+            "duration": 30,
+            "start_time": 625,
+            "end_time": 655,
+            "timestamp": "10:25"
+          },
+          "distance": 0.6513303518295288,
+          "timestamp": "10:25"
+        },
+        {
+          "content": "And so that's why compounding carries with it just a real special force mathematically.  I think that there is really no financial literacy when people don't understand time  value of money.  Liabilities are debts you owe.  The time value of money can also work against you.  A lot of people get into financial trouble by constantly spending more than they earn.  Credit is readily available today.  That's both good and bad.  It's good because credit can enhance your ability to undertake attractive investments\n\n[Visual at 659.9s]: The video frame shows a man in a suit, seated in an office setting. He appears to be mid-sentence, gesturing with his hands. In the background, there's a screen displaying charts or data. The room has modern, professional decor, with a glass wall featuring a geometric pattern. The \"izzit.org\" logo is visible in the bottom right corner.",
+          "metadata": {
+            "duration": 30,
+            "start_time": 650,
+            "end_time": 680,
+            "timestamp": "10:50"
+          },
+          "distance": 0.9918351173400879,
+          "timestamp": "10:50"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.7,
+        "temporal_score": 0.6333333333333333,
+        "final_score": 0.6833333333333333,
+        "reasoning": "The AI response accurately describes the chart's depiction of simple interest but fails to detail the growth pattern of compounding interest, which is a crucial aspect of the ground truth. The response is clear and well-structured, but it lacks completeness as it does not fully address the comparison between simple and compounding interest. The temporal alignment is reasonably close to the provided hint.",
+        "accuracy_assessment": "The response accurately describes the simple interest growth but does not provide details on compounding interest.",
+        "completeness_assessment": "The response lacks completeness as it does not cover the faster growth of compounding interest compared to simple interest.",
+        "missing_information": "Details on the growth pattern of compounding interest.",
+        "incorrect_information": "None",
+        "strengths": "The response is clear, well-structured, and accurately describes the simple interest growth.",
+        "weaknesses": "It lacks details on compounding interest, which is essential for a complete answer.",
+        "score": 0.6833333333333333
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 639.0,
+        "retrieved_seconds": [
+          600.0,
+          625.0,
+          650.0
+        ],
+        "retrieved_timestamps": [
+          "10:00",
+          "10:25",
+          "10:50"
+        ],
+        "timestamp_proximity_seconds": 11.0,
+        "computed_temporal_alignment_score": 0.6333333333333333
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:47:36.622060"
+      }
+    },
+    {
+      "question_id": 2,
+      "category": "combined_multimodal",
+      "difficulty": "medium",
+      "answer_type": "text",
+      "video_time_hint": "00:59",
+      "question": "What topic does the person likely discuss in the video at 00:59?",
+      "ground_truth": "Financial literacy and understanding money management.",
+      "rag_response": "The context provided does not include information specifically from timestamp 00:59. However, based on the surrounding context at 00:00, the video discusses financial stress among Americans despite their wealth, questioning whether people are living beyond their means, maxing out credit cards, living paycheck to paycheck, and saving for unexpected expenses. It also raises the question of achieving financial security without a high income. This suggests that around 00:59, the video might continue exploring these themes of financial management and security. However, without specific content from 00:59, this is speculative.",
+      "sources_used": [
+        {
+          "content": "going to really learn the practice of saving, goal setting, budgeting, things of that nature.  I think the biggest thing with people not knowing about the financial market or not  knowing about a plan or saving, a budget, any of the things that we discuss today is  because they are afraid that they'll sound stupid or they don't know anything about it.  So just don't talk about it at all, but I think that's the worst thing you could do.  The more you talk about things, the better you understand them.  The more you know, the more you can share.  Successful personal finance is about following sound principles and cultivating them as a\n\n[Visual at 929.9s]: The video frame shows a person wearing a white shirt, writing in a notebook with a pen. A calculator is prominently placed in the foreground, resting on the table. The setting appears to be an office or study environment. In the background, there's a blurred indoor plant. The word \"izzit\" appears in the bottom right corner.",
+          "metadata": {
+            "timestamp": "15:00",
+            "end_time": 930,
+            "duration": 30,
+            "start_time": 900
+          },
+          "distance": 1.243484377861023,
+          "timestamp": "15:00"
+        },
+        {
+          "content": "Do you even know where all your money goes?  Many people don't.  If I could only teach to young people today just one financial literacy skill, a necessity  that people understand, is to construct their own financial budget and how they execute  upon that.  What I mean by this is to understand that there are fixed expenses.  They have $3,000 that comes in, and they have $2,500 of expenses.  They need that fixed expenses, the stuff they have to, your rent, your car payment, whatever\n\n[Visual at 180.0s]: At timestamp 180.0 seconds, the video frame shows a person in a red plaid shirt sitting at a table. They are holding a pen and looking at documents in front of a laptop. The right side of the frame features an image of a dollar bill, partially visible with the word “LEGACY” printed on it. The setting appears to be a home environment, with stairs and framed pictures in the background.",
+          "metadata": {
+            "end_time": 205,
+            "duration": 30,
+            "timestamp": "02:55",
+            "start_time": 175
+          },
+          "distance": 1.2661924362182617,
+          "timestamp": "02:55"
+        },
+        {
+          "content": "Americans are wealthier than any people in the history of the world, yet many are stressed  out about their finances.  Are people living beyond their means even though their incomes are relatively high?  Are they maxing out credit cards and living paycheck to paycheck?  Are they saving for unexpected expenses?  Can you be financially secure even if you don't make a lot of money?\n\n[Visual at 0.0s]: The video frame at timestamp 0.0 seconds is completely black, showing no visible content, text, or elements.[Visual at 30.0s]: In the video frame, a person is speaking while gesturing with their hands. They are wearing a blue shirt and standing by a window. Behind them, there's a view of a bridge and green hills, indicating an outdoor urban environment. The bottom right corner has the text \"izzit.org.\"",
+          "metadata": {
+            "end_time": 30,
+            "timestamp": "00:00",
+            "duration": 30,
+            "start_time": 0
+          },
+          "distance": 1.2747862339019775,
+          "timestamp": "00:00"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.6,
+        "temporal_score": 0.0,
+        "final_score": 0.42,
+        "reasoning": "The AI response speculates on the topic discussed at 00:59 based on surrounding context, which aligns with the ground truth topic of financial literacy and money management. However, it lacks specific information from the exact timestamp, making it speculative rather than definitive. The temporal alignment is poor due to the lack of direct content from 00:59.",
+        "accuracy_assessment": "The response is factually correct in its speculation about financial topics, but it does not confirm the exact content at 00:59.",
+        "completeness_assessment": "The response covers general themes related to financial literacy but does not confirm specific details from the timestamp in question.",
+        "missing_information": "Specific content from timestamp 00:59.",
+        "incorrect_information": "None, but the response is speculative.",
+        "strengths": "The response correctly identifies relevant financial themes that are likely discussed in the video.",
+        "weaknesses": "The response lacks specific information from the exact timestamp and relies on speculation, which affects its completeness and temporal alignment.",
+        "score": 0.42
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 59.0,
+        "retrieved_seconds": [
+          900.0,
+          175.0,
+          0.0
+        ],
+        "retrieved_timestamps": [
+          "15:00",
+          "02:55",
+          "00:00"
+        ],
+        "timestamp_proximity_seconds": 59.0,
+        "computed_temporal_alignment_score": 0.0
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:47:41.737520"
+      }
+    },
+    {
+      "question_id": 3,
+      "category": "audio_content",
+      "difficulty": "easy",
+      "answer_type": "short_answer",
+      "video_time_hint": "03:39",
+      "question": "What budgeting rule is discussed to help manage monthly income?",
+      "ground_truth": "50-30-20 rule",
+      "rag_response": "The video discusses the 50-30-20 budgeting rule to help manage monthly income. At 03:20, it explains that this rule allocates 50% of your monthly income towards bills and housing, 30% towards finances, which includes paying off debt or saving, and the final 20% towards entertainment or activities you enjoy. This rule is suggested as an easy way to ensure that fixed expenses are lower than the income coming in, which is crucial for maintaining financial balance.",
+      "sources_used": [
+        {
+          "content": "They have $3,000 that comes in, and they have $2,500 of expenses.  They need that fixed expenses, the stuff they have to, your rent, your car payment, whatever  the case may be.  They need that number to be lower than what's coming in.  I think the easiest way is the 50-30-20 rule, which is 50% of your monthly income goes towards  bills and housing, 30% goes towards finances, which is paying off debt or saving, and the  final 20 goes towards entertainment or going out for things that you like to do.\n\n[Visual at 210.0s]: The image illustrates budgeting basics, featuring a check labeled \"Money In\" for $3,000 and a \"Monthly Bills\" note labeled \"Money Out\" showing $2,500 owed. An arrow indicates that \"Money In\" must be greater than \"Money Out,\" emphasizing financial balance. The text stresses this point with the phrase “MUST BE GREATER THAN\" in bold red.",
+          "metadata": {
+            "end_time": 230,
+            "timestamp": "03:20",
+            "start_time": 200,
+            "duration": 30
+          },
+          "distance": 0.7826111316680908,
+          "timestamp": "03:20"
+        },
+        {
+          "content": "Do you even know where all your money goes?  Many people don't.  If I could only teach to young people today just one financial literacy skill, a necessity  that people understand, is to construct their own financial budget and how they execute  upon that.  What I mean by this is to understand that there are fixed expenses.  They have $3,000 that comes in, and they have $2,500 of expenses.  They need that fixed expenses, the stuff they have to, your rent, your car payment, whatever\n\n[Visual at 180.0s]: At timestamp 180.0 seconds, the video frame shows a person in a red plaid shirt sitting at a table. They are holding a pen and looking at documents in front of a laptop. The right side of the frame features an image of a dollar bill, partially visible with the word “LEGACY” printed on it. The setting appears to be a home environment, with stairs and framed pictures in the background.",
+          "metadata": {
+            "duration": 30,
+            "start_time": 175,
+            "end_time": 205,
+            "timestamp": "02:55"
+          },
+          "distance": 1.0939538478851318,
+          "timestamp": "02:55"
+        },
+        {
+          "content": "means, budgeting, understanding money in, money out.  It's stuff that really sometimes can seem very basic, but clearly is not.  If you're not financially literate, then you have to worry about your spending.  You have to worry if when you retire, you can meet your goals.  It all starts with income.  Income means the money you have coming in.  How do you make your money?  The law of comparative advantage comes in handy when making career choices.  Figure out what you do well and enjoy that others value highly.  I've worked very hard and built a successful business, and I don't have to worry anymore\n\n[Visual at 90.0s]: The video frame shows a dark board titled \"Financial Literacy Chapters.\" Listed on the board are four items underlined as topics: \n\n1. **INCOME** (highlighted in green)\n2. EXPENSES\n3. ASSETS\n4. LIABILITY\n\nThe design is surrounded by dollar bill elements, including decorative scrollwork and part of a pyramid with an eye.",
+          "metadata": {
+            "end_time": 105,
+            "timestamp": "01:15",
+            "duration": 30,
+            "start_time": 75
+          },
+          "distance": 1.1217893362045288,
+          "timestamp": "01:15"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.9,
+        "temporal_score": 0.3666666666666667,
+        "final_score": 0.6939999999999998,
+        "reasoning": "The AI response accurately describes the 50-30-20 budgeting rule, aligning well with the ground truth. It provides a clear and structured explanation of how the rule allocates income. However, the temporal alignment is not perfect, as the mentioned timestamp is slightly off from the video time hint.",
+        "accuracy_assessment": "The response is factually accurate in describing the 50-30-20 rule.",
+        "completeness_assessment": "The response covers all important aspects of the 50-30-20 rule as mentioned in the ground truth.",
+        "missing_information": "None",
+        "incorrect_information": "None",
+        "strengths": "The response is clear, well-structured, and accurately describes the budgeting rule.",
+        "weaknesses": "The temporal alignment could be improved, as the timestamp mentioned is not perfectly aligned with the video time hint.",
+        "score": 0.6939999999999998
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 219.0,
+        "retrieved_seconds": [
+          200.0,
+          175.0,
+          75.0
+        ],
+        "retrieved_timestamps": [
+          "03:20",
+          "02:55",
+          "01:15"
+        ],
+        "timestamp_proximity_seconds": 19.0,
+        "computed_temporal_alignment_score": 0.3666666666666667
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:47:47.188983"
+      }
+    },
+    {
+      "question_id": 4,
+      "category": "combined_multimodal",
+      "difficulty": "medium",
+      "answer_type": "text",
+      "video_time_hint": "01:39",
+      "question": "What is suggested as a strategy for making yourself more valuable in your job?",
+      "ground_truth": "Work harder than others, be first in and last out, and avoid distractions like texting.",
+      "rag_response": "The video suggests several strategies for making yourself more valuable in your job. At 02:05, it emphasizes the importance of setting goals and working towards achieving them, regardless of whether you own a business or not. It encourages individuals to think about how they can make themselves more valuable to potential employers, co-workers, and customers. Specific actions mentioned include working harder than others, being the first one there and the last one to leave, and not texting while on the job. These choices are highlighted as ways to differentiate yourself from others and create value in the job market.\n\nAdditionally, at 02:30, the video reiterates the importance of creating value for others, rather than just putting in effort, as a key to being paid in the real world. It also touches on the importance of managing the money you earn, suggesting that financial literacy is a crucial skill.",
+      "sources_used": [
+        {
+          "content": "But what I did was rigorously plan and sort of set goals and then try to go about achieving them.  You don't have to own a business to think this way.  Start thinking how you can make yourself more valuable to potential employers, co-workers  and customers.  How can you do your current job better, even if it is a minimum-wage job, internship or  volunteer position?  Are you working harder than others?  First one there, last one to leave, not texting while on the job.  These types of choices help differentiate you from others, and they create value for\n\n[Visual at 150.0s]: The video frame shows a person wearing glasses and a blue shirt, sitting down and using a smartphone. They are looking at the phone intently. The background includes an office setting with an empty chair, a window, and a brick wall. The logo \"IZZY\" is visible in the bottom right corner.",
+          "metadata": {
+            "end_time": 155,
+            "timestamp": "02:05",
+            "start_time": 125,
+            "duration": 30
+          },
+          "distance": 0.8183274269104004,
+          "timestamp": "02:05"
+        },
+        {
+          "content": "The law of comparative advantage comes in handy when making career choices.  Figure out what you do well and enjoy that others value highly.  I've worked very hard and built a successful business, and I don't have to worry anymore  in my life about, you know, your month-to-month bills and things like that.  That is true only because I did used to.  I didn't have parents to give me money.  I didn't have anything to fall back on.  There wasn't a safety net.  But what I did was rigorously plan and sort of set goals and then try to go about achieving them.  You don't have to own a business to think this way.\n\n[Visual at 120.0s]: The video frame shows a man with glasses, viewed from the side, focusing on a computer screen. He is wearing a suit and sitting in an office setting. A blurred screen is visible in the background, suggesting he is working on a computer. The logo \"izzit.org\" is in the lower right corner.",
+          "metadata": {
+            "duration": 30,
+            "timestamp": "01:40",
+            "start_time": 100,
+            "end_time": 130
+          },
+          "distance": 1.2184667587280273,
+          "timestamp": "01:40"
+        },
+        {
+          "content": "First one there, last one to leave, not texting while on the job.  These types of choices help differentiate you from others, and they create value for  you in the job market.  Remember, in the real world, you don't get paid for effort, but rather when you create  value for others.  And managing that money is just as important as earning it.  Expenses are money going out.  How do you spend the money you've earned?  Do you even know where all your money goes?  Many people don't.  If I could only teach to young people today just one financial literacy skill, a necessity\n\n[Visual at 180.0s]: At timestamp 180.0 seconds, the video frame shows a person in a red plaid shirt sitting at a table. They are holding a pen and looking at documents in front of a laptop. The right side of the frame features an image of a dollar bill, partially visible with the word “LEGACY” printed on it. The setting appears to be a home environment, with stairs and framed pictures in the background.",
+          "metadata": {
+            "timestamp": "02:30",
+            "end_time": 180,
+            "duration": 30,
+            "start_time": 150
+          },
+          "distance": 1.2569019794464111,
+          "timestamp": "02:30"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.9,
+        "temporal_score": 0.9666666666666667,
+        "final_score": 0.926,
+        "reasoning": "The AI response accurately captures the key strategies mentioned in the ground truth, such as working harder, being first in and last out, and avoiding distractions like texting. It also adds additional context about setting goals and financial literacy, which, while relevant, are not part of the ground truth. The temporal alignment is strong, with the retrieved timestamps closely matching the video time hint.",
+        "accuracy_assessment": "The response is factually accurate and aligns well with the ground truth.",
+        "completeness_assessment": "The response covers all important aspects of the ground truth and adds some additional context.",
+        "missing_information": "None",
+        "incorrect_information": "None",
+        "strengths": "The response is accurate, complete, and well-aligned temporally. It provides a clear and structured answer.",
+        "weaknesses": "The additional context, while relevant, slightly deviates from the core focus of the ground truth.",
+        "score": 0.926
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 99.0,
+        "retrieved_seconds": [
+          125.0,
+          100.0,
+          150.0
+        ],
+        "retrieved_timestamps": [
+          "02:05",
+          "01:40",
+          "02:30"
+        ],
+        "timestamp_proximity_seconds": 1.0,
+        "computed_temporal_alignment_score": 0.9666666666666667
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:47:52.509954"
+      }
+    },
+    {
+      "question_id": 5,
+      "category": "combined_multimodal",
+      "difficulty": "easy",
+      "answer_type": "direct",
+      "video_time_hint": "03:39",
+      "question": "What budgeting rule suggests allocating 50% of income to fixed costs, 30% to debt/savings, and 20% to entertainment?",
+      "ground_truth": "50-30-20 rule",
+      "rag_response": "The budgeting rule that suggests allocating 50% of income to fixed costs, 30% to debt/savings, and 20% to entertainment is the 50-30-20 rule. This is mentioned at timestamp 03:20, where the video explains that 50% of your monthly income should go towards bills and housing, 30% towards finances such as paying off debt or saving, and the final 20% towards entertainment or activities you enjoy.",
+      "sources_used": [
+        {
+          "content": "They have $3,000 that comes in, and they have $2,500 of expenses.  They need that fixed expenses, the stuff they have to, your rent, your car payment, whatever  the case may be.  They need that number to be lower than what's coming in.  I think the easiest way is the 50-30-20 rule, which is 50% of your monthly income goes towards  bills and housing, 30% goes towards finances, which is paying off debt or saving, and the  final 20 goes towards entertainment or going out for things that you like to do.\n\n[Visual at 210.0s]: The image illustrates budgeting basics, featuring a check labeled \"Money In\" for $3,000 and a \"Monthly Bills\" note labeled \"Money Out\" showing $2,500 owed. An arrow indicates that \"Money In\" must be greater than \"Money Out,\" emphasizing financial balance. The text stresses this point with the phrase “MUST BE GREATER THAN\" in bold red.",
+          "metadata": {
+            "end_time": 230,
+            "start_time": 200,
+            "duration": 30,
+            "timestamp": "03:20"
+          },
+          "distance": 0.6851288080215454,
+          "timestamp": "03:20"
+        },
+        {
+          "content": "final 20 goes towards entertainment or going out for things that you like to do.  So obviously the fix have to come first, and you chip those away, and those get done, and  then applying percentages to the rest.  I think there's very little of that that goes on.  Some of the things that go wrong when one doesn't do it, and this is of course very  common, you end up living your life in a way of you're always playing catch-up, and  it becomes very debilitating when someone gets behind.  They may have the benefit of the consumption.\n\n[Visual at 240.0s]: The frame shows a close-up of hands interacting with a tablet or touchscreen device on a table. A keyboard is visible in the foreground, slightly out of focus. The setting appears to be an office or workspace. The izzit.org logo is displayed in the bottom right corner.",
+          "metadata": {
+            "timestamp": "03:45",
+            "start_time": 225,
+            "duration": 30,
+            "end_time": 255
+          },
+          "distance": 1.0534286499023438,
+          "timestamp": "03:45"
+        },
+        {
+          "content": "Do you even know where all your money goes?  Many people don't.  If I could only teach to young people today just one financial literacy skill, a necessity  that people understand, is to construct their own financial budget and how they execute  upon that.  What I mean by this is to understand that there are fixed expenses.  They have $3,000 that comes in, and they have $2,500 of expenses.  They need that fixed expenses, the stuff they have to, your rent, your car payment, whatever\n\n[Visual at 180.0s]: At timestamp 180.0 seconds, the video frame shows a person in a red plaid shirt sitting at a table. They are holding a pen and looking at documents in front of a laptop. The right side of the frame features an image of a dollar bill, partially visible with the word “LEGACY” printed on it. The setting appears to be a home environment, with stairs and framed pictures in the background.",
+          "metadata": {
+            "duration": 30,
+            "start_time": 175,
+            "timestamp": "02:55",
+            "end_time": 205
+          },
+          "distance": 1.075235366821289,
+          "timestamp": "02:55"
+        }
+      ],
+      "evaluation": {
+        "content_score": 1.0,
+        "temporal_score": 0.8,
+        "final_score": 0.94,
+        "reasoning": "The AI response accurately identifies the budgeting rule as the 50-30-20 rule, matching the ground truth. It provides a clear and complete explanation of the rule's allocation percentages, directly addressing the query. The temporal alignment is strong, with the mentioned timestamp being very close to the video time hint and a high computed temporal alignment score.",
+        "accuracy_assessment": "The response is factually accurate, correctly identifying the budgeting rule and its allocations.",
+        "completeness_assessment": "The response covers all important aspects of the ground truth, including the specific allocation percentages and their purposes.",
+        "missing_information": "None",
+        "incorrect_information": "None",
+        "strengths": "The response is accurate, complete, relevant, and clearly structured. It also aligns well temporally with the video content.",
+        "weaknesses": "There are no significant weaknesses in the response.",
+        "score": 0.94
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 219.0,
+        "retrieved_seconds": [
+          200.0,
+          225.0,
+          175.0
+        ],
+        "retrieved_timestamps": [
+          "03:20",
+          "03:45",
+          "02:55"
+        ],
+        "timestamp_proximity_seconds": 6.0,
+        "computed_temporal_alignment_score": 0.8
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:47:57.211077"
+      }
+    },
+    {
+      "question_id": 6,
+      "category": "combined_multimodal",
+      "difficulty": "medium",
+      "answer_type": "text",
+      "video_time_hint": "04:19",
+      "question": "What is described as the first step towards financial literacy in the transcript?",
+      "ground_truth": "Layering of financial priorities in monthly cash flow planning.",
+      "rag_response": "The first step towards financial literacy described in the transcript is constructing and executing a financial budget. At 02:55, the video emphasizes the importance of understanding where all your money goes and highlights the necessity of constructing a financial budget as a key financial literacy skill. It mentions the need to understand fixed expenses, such as rent and car payments, in relation to income.",
+      "sources_used": [
+        {
+          "content": "Are they maxing out credit cards and living paycheck to paycheck?  Are they saving for unexpected expenses?  Can you be financially secure even if you don't make a lot of money?  Can ordinary folks invest in the stock market with manageable risk?  The answers to these questions are the beginning of a checklist for what we call financial  literacy.  When you talk about the checklist of things that people need to understand to be considered  financially literate, I think it delves into a number of categories.\n\n[Visual at 30.0s]: In the video frame, a person is speaking while gesturing with their hands. They are wearing a blue shirt and standing by a window. Behind them, there's a view of a bridge and green hills, indicating an outdoor urban environment. The bottom right corner has the text \"izzit.org.\"",
+          "metadata": {
+            "timestamp": "00:25",
+            "end_time": 55,
+            "start_time": 25,
+            "duration": 30
+          },
+          "distance": 0.7233262062072754,
+          "timestamp": "00:25"
+        },
+        {
+          "content": "When you talk about the checklist of things that people need to understand to be considered  financially literate, I think it delves into a number of categories.  It numbers into your basic, everyday financial living, the basics of debt and understanding  just sort of what credit card debt means, what mortgage debt means, what a car payment  means, budgeting, understanding money in, money out.  It's stuff that really sometimes can seem very basic, but clearly is not.  If you're not financially literate, then you have to worry about your spending.\n\n[Visual at 60.0s]: The video frame shows a man in a suit and tie sitting in an office setting, gesturing with his right hand. In the background, there is a screen displaying colorful charts or data, likely stock market information. The setting appears formal, with a conference table and a laptop on it. The logo \"izzit.org\" is visible in the bottom right corner.",
+          "metadata": {
+            "duration": 30,
+            "end_time": 80,
+            "start_time": 50,
+            "timestamp": "00:50"
+          },
+          "distance": 0.77077317237854,
+          "timestamp": "00:50"
+        },
+        {
+          "content": "Do you even know where all your money goes?  Many people don't.  If I could only teach to young people today just one financial literacy skill, a necessity  that people understand, is to construct their own financial budget and how they execute  upon that.  What I mean by this is to understand that there are fixed expenses.  They have $3,000 that comes in, and they have $2,500 of expenses.  They need that fixed expenses, the stuff they have to, your rent, your car payment, whatever\n\n[Visual at 180.0s]: At timestamp 180.0 seconds, the video frame shows a person in a red plaid shirt sitting at a table. They are holding a pen and looking at documents in front of a laptop. The right side of the frame features an image of a dollar bill, partially visible with the word “LEGACY” printed on it. The setting appears to be a home environment, with stairs and framed pictures in the background.",
+          "metadata": {
+            "end_time": 205,
+            "duration": 30,
+            "timestamp": "02:55",
+            "start_time": 175
+          },
+          "distance": 0.8203452229499817,
+          "timestamp": "02:55"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.5,
+        "temporal_score": 0.0,
+        "final_score": 0.35,
+        "reasoning": "The AI response inaccurately identifies the first step towards financial literacy as constructing a financial budget, whereas the ground truth specifies layering of financial priorities in monthly cash flow planning. The response partially covers relevant aspects by discussing budgeting, which is related but not the same as the ground truth. The temporal alignment is poor, as the response's timestamp (02:55) is far from the video time hint (04:19), resulting in a temporal score of 0.0.",
+        "accuracy_assessment": "The response inaccurately identifies the first step towards financial literacy, as it does not match the ground truth.",
+        "completeness_assessment": "The response does not cover all important aspects from the ground truth, missing the concept of layering financial priorities.",
+        "missing_information": "Layering of financial priorities in monthly cash flow planning.",
+        "incorrect_information": "Constructing and executing a financial budget as the first step.",
+        "strengths": "The response is clear and well-structured, providing details about budgeting.",
+        "weaknesses": "The response inaccurately identifies the first step and fails to align temporally with the provided hint.",
+        "score": 0.35
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 259.0,
+        "retrieved_seconds": [
+          25.0,
+          50.0,
+          175.0
+        ],
+        "retrieved_timestamps": [
+          "00:25",
+          "00:50",
+          "02:55"
+        ],
+        "timestamp_proximity_seconds": 84.0,
+        "computed_temporal_alignment_score": 0.0
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:48:01.296411"
+      }
+    },
+    {
+      "question_id": 7,
+      "category": "combined_multimodal",
+      "difficulty": "easy",
+      "answer_type": "text",
+      "video_time_hint": "10:39",
+      "question": "What financial concept illustrates how $100 can grow over time when a 5% interest is applied?",
+      "ground_truth": "Compounding interest",
+      "rag_response": "The financial concept illustrating how $100 can grow over time with a 5% interest is explained through both simple and compounding interest. At 10:00, the video describes simple interest, where the 5% is applied each year to the original $100, resulting in a gradual increase: $105 after the first year, $110 after the second year, and so on, reaching $120 after four years. The visual at 629.9s supports this explanation with a graph showing the gradual increase of money over time under simple interest.\n\nAt 10:25, the concept of compounding interest is introduced, where the 5% is applied to the new total each year, not just the original $100. This means after the first year, the interest is applied to $105, resulting in $111, and this process continues, allowing the amount to grow more significantly over time. The same visual at 629.9s compares the growth of money under simple versus compounding interest, illustrating the more substantial increase with compounding interest due to its mathematical properties.",
+      "sources_used": [
+        {
+          "content": "When you put time on your side, the leverage they get on that contribution to themselves  because of the time value of money is monumental.  And there's calculators that people can play with to go see, and they never believe the  results.  Simple interest would just work like this.  You have $100, you earn 5%, you now have $105.  And then you're going to make another 5% on that $100.  Now you have $110, the next year $115, the next year $120.  So that 5% is simply being applied to your original $100.\n\n[Visual at 629.9s]: The frame displays a graph comparing simple and compounding interest. The x-axis is labeled \"Years\" ranging from 0 to 25, and the y-axis is labeled \"Money.\" A red line represents the growth of money over time, showing a gradual increase to $225 at 25 years. A hundred-dollar bill is depicted at the start of the axis. The title at the top reads \"Simple vs. Compounding Interest,\" and the logo \"izzit\" is in the bottom right corner.",
+          "metadata": {
+            "duration": 30,
+            "start_time": 600,
+            "timestamp": "10:00",
+            "end_time": 630
+          },
+          "distance": 0.5863409042358398,
+          "timestamp": "10:00"
+        },
+        {
+          "content": "So that 5% is simply being applied to your original $100.  Compounding means that your $100 goes into $105 for the first year, but then 5% gets  applied to $105.  And let's say that number's $111, and then it gets applied to that.  So the numbers start to break apart from the original denominator of the money.  And so that's why compounding carries with it just a real special force mathematically.  I think that there is really no financial literacy when people don't understand time\n\n[Visual at 629.9s]: The frame displays a graph comparing simple and compounding interest. The x-axis is labeled \"Years\" ranging from 0 to 25, and the y-axis is labeled \"Money.\" A red line represents the growth of money over time, showing a gradual increase to $225 at 25 years. A hundred-dollar bill is depicted at the start of the axis. The title at the top reads \"Simple vs. Compounding Interest,\" and the logo \"izzit\" is in the bottom right corner.",
+          "metadata": {
+            "start_time": 625,
+            "end_time": 655,
+            "duration": 30,
+            "timestamp": "10:25"
+          },
+          "distance": 0.6095128655433655,
+          "timestamp": "10:25"
+        },
+        {
+          "content": "An asset earning 3% annually will double in value in 23 years.  But an asset earning 7% will double in value every 10 years.  Investing in the stock market offers opportunities for everyone.  It makes such a difference when you can really exploit the time value of money.  When you put time on your side, the leverage they get on that contribution to themselves  because of the time value of money is monumental.  And there's calculators that people can play with to go see, and they never believe the\n\n[Visual at 599.9s]: The frame shows a man in a suit and tie speaking, gesturing with his hands, in a modern office setting. Behind him, a screen displays data and graphs. On the table to the left, an open laptop is visible. The logo “izzit.org” appears in the bottom right corner.",
+          "metadata": {
+            "start_time": 575,
+            "end_time": 605,
+            "timestamp": "09:35",
+            "duration": 30
+          },
+          "distance": 0.9082836508750916,
+          "timestamp": "09:35"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.8,
+        "temporal_score": 0.5333333333333333,
+        "final_score": 0.706,
+        "reasoning": "The AI response accurately describes both simple and compounding interest, which are relevant to the query. However, the query specifically asks about compounding interest, and the response includes additional information about simple interest, which is not necessary. The temporal alignment is moderate, as the timestamps provided are close to the video time hint.",
+        "accuracy_assessment": "The response is factually accurate in explaining both simple and compounding interest.",
+        "completeness_assessment": "The response covers the concept of compounding interest but includes unnecessary details about simple interest.",
+        "missing_information": "None",
+        "incorrect_information": "None",
+        "strengths": "The response is clear, well-structured, and factually accurate. It provides a good explanation of both simple and compounding interest.",
+        "weaknesses": "The response includes unnecessary information about simple interest, which is not directly relevant to the query. The temporal alignment could be improved.",
+        "score": 0.706
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 639.0,
+        "retrieved_seconds": [
+          600.0,
+          625.0,
+          575.0
+        ],
+        "retrieved_timestamps": [
+          "10:00",
+          "10:25",
+          "09:35"
+        ],
+        "timestamp_proximity_seconds": 14.0,
+        "computed_temporal_alignment_score": 0.5333333333333333
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:48:07.882711"
+      }
+    },
+    {
+      "question_id": 8,
+      "category": "combined_multimodal",
+      "difficulty": "easy",
+      "answer_type": "text",
+      "video_time_hint": "07:19",
+      "question": "What is a mutual fund?",
+      "ground_truth": "A managed portfolio of many different stocks.",
+      "rag_response": "A mutual fund is described at 07:05 as a professionally managed investment portfolio that pools money from various investors who are looking to diversify their investments. It is highlighted as the easiest way to ensure that investors are not putting all their eggs in one basket. This means that instead of investing in a single stock, investors can gain exposure to a wide range of companies through a mutual fund.",
+      "sources_used": [
+        {
+          "content": "an index fund or an ETF or a mutual fund because they are getting broad exposure to many different  companies instead of just buying one position.  What's all this talk of index funds and mutual funds?  A mutual fund is a professionally managed investment portfolio that pulls money from  all sorts of investors like you who are looking to diversify their investments.  It's the easiest way to ensure you aren't putting all those eggs in one basket.  Index funds or exchange-traded funds, ETFs, are similar except that they are managed to\n\n[Visual at 449.9s]: The video frame shows a close-up of a hand holding a pen, pointing at a line graph. The graph features fluctuating data with a blue shaded area. The x-axis includes months from March to December, while the y-axis is marked with numerical values. The bottom right corner displays the logo \"izzit\" with \"ORG\" beneath it.",
+          "metadata": {
+            "timestamp": "07:05",
+            "end_time": 455,
+            "start_time": 425,
+            "duration": 30
+          },
+          "distance": 0.8323203325271606,
+          "timestamp": "07:05"
+        },
+        {
+          "content": "It's the easiest way to ensure you aren't putting all those eggs in one basket.  Index funds or exchange-traded funds, ETFs, are similar except that they are managed to  match the performance of a particular group of companies, say, a group of tech companies  or a group of consumer goods companies.  Instead of picking individual stocks, I want to own Apple and I want to own Nike, they  might just buy an index that includes a whole basket of these companies together.  There's all kinds of different indexes and therefore index funds out there.\n\n[Visual at 479.9s]: The video frame shows a digital stock market ticker board. It displays various stock names, numbers, and percentages in red, green, and white fonts. The data includes stock symbols, values, and percentage changes. Green indicates positive changes, whereas red indicates negative changes. The overall design is typical of financial information displays in trading environments.",
+          "metadata": {
+            "duration": 30,
+            "timestamp": "07:30",
+            "start_time": 450,
+            "end_time": 480
+          },
+          "distance": 1.0925685167312622,
+          "timestamp": "07:30"
+        },
+        {
+          "content": "so you're getting an interest in that company, and you're becoming an owner of that company.  And it entitles you to the stream of profits that company hopefully will make in the future.  It has risk, because the company may not make it, so the stock market is a way of funding  business in America that carries with it an appropriate level of risk and reward.  The best way for somebody to invest in the stock market with a small amount is by purchasing  an index fund or an ETF or a mutual fund because they are getting broad exposure to many different\n\n[Visual at 420.0s]: The video frame shows a digital stock market display with rows of numbers and symbols. Tickers like \"MDA +8.07%\" and \"NWA +1.403\" are prominently featured in green, indicating positive values. A mix of blue and white cells hold various numeric values, while \"EGB -459\" is visible in red, suggesting a negative figure. Overlaying the data, a colored graph in green, red, and purple shows stock trends. The iZ3D logo is located at the bottom right corner.",
+          "metadata": {
+            "duration": 30,
+            "timestamp": "06:40",
+            "start_time": 400,
+            "end_time": 430
+          },
+          "distance": 1.2311463356018066,
+          "timestamp": "06:40"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.9,
+        "temporal_score": 0.6333333333333333,
+        "final_score": 0.82,
+        "reasoning": "The AI response accurately describes a mutual fund as a professionally managed investment portfolio that pools money from various investors, which aligns with the ground truth of being a managed portfolio of different stocks. It also adds the benefit of diversification, which is relevant and enhances the completeness of the response. The temporal alignment is reasonably close to the video time hint, contributing to a good temporal score.",
+        "accuracy_assessment": "The response is factually accurate in describing a mutual fund as a managed investment portfolio that pools money from investors.",
+        "completeness_assessment": "The response covers the essential aspect of a mutual fund being a managed portfolio of different stocks and adds relevant information about diversification.",
+        "missing_information": "No key information is missing.",
+        "incorrect_information": "No incorrect information is present.",
+        "strengths": "The response is accurate, relevant, and provides additional useful context about diversification. It is also clear and well-structured.",
+        "weaknesses": "The response could be slightly more concise to match the brevity of the ground truth.",
+        "score": 0.82
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 439.0,
+        "retrieved_seconds": [
+          425.0,
+          450.0,
+          400.0
+        ],
+        "retrieved_timestamps": [
+          "07:05",
+          "07:30",
+          "06:40"
+        ],
+        "timestamp_proximity_seconds": 11.0,
+        "computed_temporal_alignment_score": 0.6333333333333333
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:48:12.369979"
+      }
+    },
+    {
+      "question_id": 9,
+      "category": "audio_content",
+      "difficulty": "easy",
+      "answer_type": "text",
+      "video_time_hint": "08:19",
+      "question": "What is a common index that represents 500 major publicly traded U.S. companies?",
+      "ground_truth": "S&P 500",
+      "rag_response": "At timestamp 07:55, the video mentions the S&P 500 as a common index that represents 500 major publicly traded U.S. companies. This index is part of a broader discussion on diversification and how investing in index funds can provide exposure to a wide range of companies, reducing the risk associated with investing in individual stocks.",
+      "sources_used": [
+        {
+          "content": "might just buy an index that includes a whole basket of these companies together.  There's all kinds of different indexes and therefore index funds out there.  The most common might be the S&P 500, representing sort of 500 major publicly traded U.S. companies.  With diversification, you can take comfort in knowing that when the value of one asset  is down, others will likely be up.  But they want to make sure that the purpose of the money they're putting in is longer-term  money.  The return of the stock market's been very good over time, but there's periods of time\n\n[Visual at 479.9s]: The video frame shows a digital stock market ticker board. It displays various stock names, numbers, and percentages in red, green, and white fonts. The data includes stock symbols, values, and percentage changes. Green indicates positive changes, whereas red indicates negative changes. The overall design is typical of financial information displays in trading environments.",
+          "metadata": {
+            "timestamp": "07:55",
+            "end_time": 505,
+            "start_time": 475,
+            "duration": 30
+          },
+          "distance": 0.7292056083679199,
+          "timestamp": "07:55"
+        },
+        {
+          "content": "It's the easiest way to ensure you aren't putting all those eggs in one basket.  Index funds or exchange-traded funds, ETFs, are similar except that they are managed to  match the performance of a particular group of companies, say, a group of tech companies  or a group of consumer goods companies.  Instead of picking individual stocks, I want to own Apple and I want to own Nike, they  might just buy an index that includes a whole basket of these companies together.  There's all kinds of different indexes and therefore index funds out there.\n\n[Visual at 479.9s]: The video frame shows a digital stock market ticker board. It displays various stock names, numbers, and percentages in red, green, and white fonts. The data includes stock symbols, values, and percentage changes. Green indicates positive changes, whereas red indicates negative changes. The overall design is typical of financial information displays in trading environments.",
+          "metadata": {
+            "duration": 30,
+            "end_time": 480,
+            "start_time": 450,
+            "timestamp": "07:30"
+          },
+          "distance": 0.9510610103607178,
+          "timestamp": "07:30"
+        },
+        {
+          "content": "an index fund or an ETF or a mutual fund because they are getting broad exposure to many different  companies instead of just buying one position.  What's all this talk of index funds and mutual funds?  A mutual fund is a professionally managed investment portfolio that pulls money from  all sorts of investors like you who are looking to diversify their investments.  It's the easiest way to ensure you aren't putting all those eggs in one basket.  Index funds or exchange-traded funds, ETFs, are similar except that they are managed to\n\n[Visual at 449.9s]: The video frame shows a close-up of a hand holding a pen, pointing at a line graph. The graph features fluctuating data with a blue shaded area. The x-axis includes months from March to December, while the y-axis is marked with numerical values. The bottom right corner displays the logo \"izzit\" with \"ORG\" beneath it.",
+          "metadata": {
+            "timestamp": "07:05",
+            "end_time": 455,
+            "start_time": 425,
+            "duration": 30
+          },
+          "distance": 1.0102736949920654,
+          "timestamp": "07:05"
+        }
+      ],
+      "evaluation": {
+        "content_score": 1.0,
+        "temporal_score": 0.2,
+        "final_score": 0.86,
+        "reasoning": "The AI response accurately identifies the S&P 500 as the index representing 500 major publicly traded U.S. companies, which matches the ground truth. It also provides additional context about diversification and index funds, enhancing completeness and relevance. The temporal alignment is weak, as the mentioned timestamp is 24 seconds away from the video time hint, resulting in a low temporal score.",
+        "accuracy_assessment": "The response is factually accurate, correctly identifying the S&P 500 index.",
+        "completeness_assessment": "The response covers all important aspects of the ground truth and adds relevant context about diversification.",
+        "missing_information": "None",
+        "incorrect_information": "None",
+        "strengths": "The response is accurate, complete, and provides additional relevant context.",
+        "weaknesses": "The temporal alignment is weak, with a significant discrepancy between the mentioned timestamp and the video time hint.",
+        "score": 0.86
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 499.0,
+        "retrieved_seconds": [
+          475.0,
+          450.0,
+          425.0
+        ],
+        "retrieved_timestamps": [
+          "07:55",
+          "07:30",
+          "07:05"
+        ],
+        "timestamp_proximity_seconds": 24.0,
+        "computed_temporal_alignment_score": 0.19999999999999996
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:48:17.214758"
+      }
+    },
+    {
+      "question_id": 10,
+      "category": "combined_multimodal",
+      "difficulty": "easy",
+      "answer_type": "text",
+      "video_time_hint": "13:19",
+      "question": "What financial advice is emphasized in the transcript regarding the use of credit cards?",
+      "ground_truth": "Avoiding credit card debt early on.",
+      "rag_response": "The financial advice emphasized in the transcript regarding the use of credit cards is to avoid using them for purchases that do not retain value, as this can lead to financial difficulties. At 12:55, it is highlighted that using credit for vacations, surfboards, clothes shopping, and nights out results in having no asset but still retaining the debt, which ultimately makes you poorer. The video stresses that avoiding credit card debt early on is a significant benefit for young people, as unwinding such debt can be debilitating when trying to advance in adult life.\n\nAt 12:30, the advice continues by warning against borrowing for items that will soon lose value, such as using student loans for non-educational expenses or maxing out credit cards and only paying the minimum due. This behavior leads to financial anxiety and declining wealth due to large interest payments on consumed items.\n\nFinally, at 11:15, the video distinguishes between using credit for assets versus consumption. It mentions that while credit can be beneficial for investments like education or a home, using it for consumables like pizza, which do not retain value, is financially unwise.",
+      "sources_used": [
+        {
+          "content": "As a general rule, paying for your vacations and your surfboards and your clothes shopping  and your nights out with your friends with credit, well clearly the asset is gone.  You have zero of asset, but you still have the debit.  So all you're doing is making yourself poorer by doing that.  The avoidance of credit card debt early on is probably one of the great blessings a young  person can ever give themselves.  It's very debilitating to have to unwind significant credit card debt when you're really trying  to get ahead and move forward in your adult life.\n\n[Visual at 779.9s]: A man in a suit and tie is speaking in an office setting. He has glasses and a beard. Behind him, a screen displays colored data, possibly related to stock markets or financial information. The logo \"izzit.org\" is visible in the bottom right corner.",
+          "metadata": {
+            "timestamp": "12:55",
+            "start_time": 775,
+            "duration": 30,
+            "end_time": 805
+          },
+          "distance": 0.8526632785797119,
+          "timestamp": "12:55"
+        },
+        {
+          "content": "into a career, into a future, to education.  But borrowing can be bad.  When you borrow to buy things that will soon be of little value, use student loans to go  on spring break, or max out credit cards only to pay the minimum amount due.  When you recklessly spend more than you earn, your financial anxiety will build as your  wealth declines and you make large interest payments on items you've already consumed.  As a general rule, paying for your vacations and your surfboards and your clothes shopping  and your nights out with your friends with credit, well clearly the asset is gone.\n\n[Visual at 779.9s]: A man in a suit and tie is speaking in an office setting. He has glasses and a beard. Behind him, a screen displays colored data, possibly related to stock markets or financial information. The logo \"izzit.org\" is visible in the bottom right corner.",
+          "metadata": {
+            "duration": 30,
+            "end_time": 780,
+            "timestamp": "12:30",
+            "start_time": 750
+          },
+          "distance": 0.9250909090042114,
+          "timestamp": "12:30"
+        },
+        {
+          "content": "Credit is readily available today.  That's both good and bad.  It's good because credit can enhance your ability to undertake attractive investments  such as a college education or a home.  I fundamentally believe that there's a key difference between buying something with credit  that is an asset versus consuming something with credit.  When you go to the pizza place with your friends and use money you don't have, you don't still  have the pizza.  It is really gone.\n\n[Visual at 689.9s]: The video frame shows a man in a suit and tie, identified by the text overlay as David Bahnsen, CIO of The Bahnsen Group. He appears to be speaking while seated in an office setting. In the background, there is a screen displaying what looks like stock information. The logo \"izzit.org\" is visible in the bottom right corner.",
+          "metadata": {
+            "end_time": 705,
+            "start_time": 675,
+            "duration": 30,
+            "timestamp": "11:15"
+          },
+          "distance": 0.9799661636352539,
+          "timestamp": "11:15"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.9,
+        "temporal_score": 0.2,
+        "final_score": 0.69,
+        "reasoning": "The AI response accurately captures the essence of the financial advice given in the transcript, emphasizing the avoidance of credit card debt and the pitfalls of using credit for non-value-retaining purchases. It covers the main points and provides relevant examples. However, the temporal alignment is weak, as the timestamps provided are not closely aligned with the video time hint.",
+        "accuracy_assessment": "The response is factually accurate, correctly identifying the advice to avoid credit card debt and the reasons behind it.",
+        "completeness_assessment": "The response is mostly complete, covering the key aspects of the advice given in the transcript, including examples of poor credit use.",
+        "missing_information": "No significant information is missing.",
+        "incorrect_information": "No incorrect information is present.",
+        "strengths": "The response is clear, well-structured, and directly addresses the query with accurate and relevant information.",
+        "weaknesses": "The temporal alignment is weak, with the provided timestamps not closely matching the video time hint.",
+        "score": 0.69
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 799.0,
+        "retrieved_seconds": [
+          775.0,
+          750.0,
+          675.0
+        ],
+        "retrieved_timestamps": [
+          "12:55",
+          "12:30",
+          "11:15"
+        ],
+        "timestamp_proximity_seconds": 24.0,
+        "computed_temporal_alignment_score": 0.19999999999999996
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:48:23.685582"
+      }
+    },
+    {
+      "question_id": 11,
+      "category": "audio_content",
+      "difficulty": "medium",
+      "answer_type": "text",
+      "video_time_hint": "08:19",
+      "question": "What is described as the most powerful force in the universe related to financial planning?",
+      "ground_truth": "Compound interest",
+      "rag_response": "The most powerful force in the universe related to financial planning, as described in the video, is compound interest. This is mentioned at both 08:20 and 08:45, where it is highlighted as a powerful tool in financial planning. Albert Einstein is quoted as saying that compound interest is the most powerful force in the universe. The video emphasizes the importance of starting to save and invest early to take full advantage of compound interest, noting that over 20 to 30 years, it can add hundreds of thousands of dollars to one's savings, especially for middle-class families. The visual elements at these timestamps show a man in a suit discussing these concepts in a modern conference room setting, with charts displayed in the background.",
+      "sources_used": [
+        {
+          "content": "But they want to make sure that the purpose of the money they're putting in is longer-term  money.  The return of the stock market's been very good over time, but there's periods of time  where it can be quite volatile.  And so that's where one's financial literacy will hopefully lead to them understanding  what instruments are good for short-term goals, what instruments are good for intermediate  goals, and then longer term.  One powerful tool in your plan is compound interest.  Albert Einstein once stated, the most powerful force in the universe is compound interest.\n\n[Visual at 509.9s]: In the video frame at 509.9 seconds, a man in a blue suit, white shirt, and glasses is speaking and using hand gestures. He is seated in a modern conference room with a laptop and a screen displaying charts in the background. The logo \"izzit.org\" is visible in the bottom right corner.",
+          "metadata": {
+            "end_time": 530,
+            "start_time": 500,
+            "timestamp": "08:20",
+            "duration": 30
+          },
+          "distance": 1.0878212451934814,
+          "timestamp": "08:20"
+        },
+        {
+          "content": "Albert Einstein once stated, the most powerful force in the universe is compound interest.  The best way to take advantage of it is to start saving when you're young and investing  strategically after you have your real-world savings account ready.  Over the course of 20, 30 years of compounding, it's adding hundreds of thousands of dollars.  I'm saying for regular middle-class families, the difference between starting to save at  age 50 and starting to save at age 25 can be hundreds of thousands of dollars.  And that's just simply for the benefit of time and allowing that money to work for them\n\n[Visual at 539.9s]: The video frame shows a man dressed in a suit and tie, sitting in a modern office. He has his hands clasped and appears to be speaking. Behind him is a conference table with a closed laptop and a chair. On the wall, there is a screen displaying charts with numbers, possibly financial or stock data. The logo \"izzit.org\" is visible in the lower right corner. The office setting is contemporary with glass partition walls.",
+          "metadata": {
+            "end_time": 555,
+            "start_time": 525,
+            "duration": 30,
+            "timestamp": "08:45"
+          },
+          "distance": 1.1302868127822876,
+          "timestamp": "08:45"
+        },
+        {
+          "content": "Maximize those earning opportunities.  Save to build up assets, things you own.  Put together a financial plan and limit your expenses and liabilities to things that increase  assets or your ability to earn an income.  Most people don't need an education or know how to buy more pizza or go out with their  friends more, but it takes education and it takes sacrifice, character traits if one's  going to really learn the practice of saving, goal setting, budgeting, things of that nature.  I think the biggest thing with people not knowing about the financial market or not\n\n[Visual at 899.9s]: A man in a suit is speaking in a conference room. He is wearing glasses and gesturing with his hands. Behind him, there's a large screen displaying charts or data. A laptop lies on the table. The logo \"izzit.org\" is visible in the bottom right corner.",
+          "metadata": {
+            "end_time": 905,
+            "duration": 30,
+            "start_time": 875,
+            "timestamp": "14:35"
+          },
+          "distance": 1.2044332027435303,
+          "timestamp": "14:35"
+        }
+      ],
+      "evaluation": {
+        "content_score": 1.0,
+        "temporal_score": 0.9666666666666667,
+        "final_score": 0.9866666666666667,
+        "reasoning": "The AI response accurately identifies compound interest as the most powerful force in the universe related to financial planning, aligning with the ground truth. It provides additional context by quoting Albert Einstein and explaining the benefits of compound interest over time. The response is clear, well-structured, and directly addresses the query. The temporal alignment is excellent, with the mentioned timestamps closely matching the video time hint and retrieved timestamps.",
+        "accuracy_assessment": "The response is factually accurate, correctly identifying compound interest and providing relevant details.",
+        "completeness_assessment": "The response covers all important aspects from the ground truth, including the identification of compound interest and its significance.",
+        "missing_information": "None",
+        "incorrect_information": "None",
+        "strengths": "The response is accurate, complete, relevant, and clear. It provides additional context and aligns well with the temporal hint.",
+        "weaknesses": "None",
+        "score": 0.9866666666666667
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 499.0,
+        "retrieved_seconds": [
+          500.0,
+          525.0,
+          875.0
+        ],
+        "retrieved_timestamps": [
+          "08:20",
+          "08:45",
+          "14:35"
+        ],
+        "timestamp_proximity_seconds": 1.0,
+        "computed_temporal_alignment_score": 0.9666666666666667
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:48:29.770120"
+      }
+    },
+    {
+      "question_id": 12,
+      "category": "combined_multimodal",
+      "difficulty": "medium",
+      "answer_type": "text",
+      "video_time_hint": "13:39",
+      "question": "What is one emotional consequence of excessive debt mentioned in the transcript?",
+      "ground_truth": "Anxiety",
+      "rag_response": "One emotional consequence of excessive debt mentioned in the transcript is that it drains on people's joy and adds to their anxiety. This is discussed at timestamp 14:10, where it is explained that excessive debt takes away hope and the feeling that one can move forward, impacting their emotional well-being.",
+      "sources_used": [
+        {
+          "content": "You get a raise, but you don't get to save or invest any of the money because you're  still getting out from being behind.  The worst ramifications of excessive debt have always been emotional.  They drain on people's joy.  They add to their anxiety.  They take away hope.  They take away from that feeling that you can move forward.  So income is the money you earn.  Maximize those earning opportunities.  Save to build up assets, things you own.\n\n[Visual at 869.9s]: The video frame shows a person in a suit with a striped tie, speaking and gesturing with one hand. They are seated in a modern office setting. A large screen displaying graphs or financial data is mounted on the wall in the background. There is also a laptop on the table. The text \"izzit.org\" is visible in the bottom right corner.",
+          "metadata": {
+            "start_time": 850,
+            "duration": 30,
+            "timestamp": "14:10",
+            "end_time": 880
+          },
+          "distance": 0.849066972732544,
+          "timestamp": "14:10"
+        },
+        {
+          "content": "It's very debilitating to have to unwind significant credit card debt when you're really trying  to get ahead and move forward in your adult life.  It's going to make you a lot less financially secure because you're going to have stress  and have to worry about your interest rates going up from not being able to pay off those  cards every month.  Someone could get to a point where they're literally spending over $1,000 a month and  they're not chipping away at the debt at all.  And I think that that is what really ends up happening is you get used to the idea,\n\n[Visual at 809.9s]: The frame shows a woman sitting in an office setting, speaking or being interviewed. She is wearing a yellow jacket over a blue top. Large glass windows and conference room chairs are visible in the background. On the screen, text reads \"Jennifer Noone, Financial Advisor - Merrill Lynch.\" The izzit.org logo is visible in the bottom right corner.",
+          "metadata": {
+            "end_time": 830,
+            "timestamp": "13:20",
+            "duration": 30,
+            "start_time": 800
+          },
+          "distance": 0.8656232357025146,
+          "timestamp": "13:20"
+        },
+        {
+          "content": "it becomes very debilitating when someone gets behind.  They may have the benefit of the consumption.  Then a new paycheck comes, a new bonus comes, and they don't get to enjoy the fruit of it  because they're paying off the last toy that they purchased, and so you live behind instead  of forward.  I think that has a profound impact on one's stress level, but also just their capacity  for the enjoyment of life.  If people just started with that, the layering of financial priorities in their month-to-month\n\n[Visual at 270.0s]: The video frame shows a person seated at a table, gesturing with their hands. They are wearing a blue suit and tie, and glasses. Behind them, there is a large screen displaying charts or graphs, possibly financial data. The setting appears to be an office or conference room, with a laptop on the table. The \"izzit.org\" logo is visible in the bottom right corner.",
+          "metadata": {
+            "duration": 30,
+            "timestamp": "04:10",
+            "start_time": 250,
+            "end_time": 280
+          },
+          "distance": 0.9442316293716431,
+          "timestamp": "04:10"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.9,
+        "temporal_score": 0.3666666666666667,
+        "final_score": 0.6939999999999998,
+        "reasoning": "The AI response accurately identifies 'anxiety' as an emotional consequence of excessive debt, which matches the ground truth. It also provides additional context about how debt affects emotional well-being, which enhances completeness. The response is clear and well-structured. However, the temporal alignment is not perfect, as the timestamp provided (14:10) is slightly off from the video time hint (13:39), resulting in a moderate temporal score.",
+        "accuracy_assessment": "The response is factually accurate as it correctly identifies 'anxiety' as an emotional consequence of excessive debt.",
+        "completeness_assessment": "The response covers the key aspect of the ground truth and adds relevant context about the impact on emotional well-being.",
+        "missing_information": "None",
+        "incorrect_information": "None",
+        "strengths": "The response accurately identifies the emotional consequence and provides additional context, enhancing understanding.",
+        "weaknesses": "The temporal alignment could be improved to better match the video time hint.",
+        "score": 0.6939999999999998
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 819.0,
+        "retrieved_seconds": [
+          850.0,
+          800.0,
+          250.0
+        ],
+        "retrieved_timestamps": [
+          "14:10",
+          "13:20",
+          "04:10"
+        ],
+        "timestamp_proximity_seconds": 19.0,
+        "computed_temporal_alignment_score": 0.3666666666666667
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:48:33.934233"
+      }
+    },
+    {
+      "question_id": 13,
+      "category": "combined_multimodal",
+      "difficulty": "medium",
+      "answer_type": "direct",
+      "video_time_hint": "09:19",
+      "question": "What is the difference in savings by age 65 when starting to save at age 25 versus age 50, assuming an annual saving of $2,000 with an 8% interest rate?",
+      "ground_truth": "$606,487 at age 25 vs $65,500 at age 50",
+      "rag_response": "The video context does not provide specific calculations or examples for the exact difference in savings by age 65 when starting to save at age 25 versus age 50, assuming an annual saving of $2,000 with an 8% interest rate. However, it does emphasize the significant impact of starting to save earlier due to the power of compound interest.\n\nAt 08:45, the video mentions that starting to save at age 25 instead of age 50 can result in a difference of hundreds of thousands of dollars, highlighting the benefit of time and allowing money to work over a longer period. This is further supported by the statement at 09:10, which explains that diversified stockholdings have historically earned about a 7% real annual rate of return, and the importance of the rate of return in growing investments over time.\n\nFor a more precise calculation, external financial tools or calculators would be needed, as suggested at 10:00, where the video mentions that people can use calculators to see the impact of time on their savings, though specific figures are not provided in the video context itself.",
+      "sources_used": [
+        {
+          "content": "age 50 and starting to save at age 25 can be hundreds of thousands of dollars.  And that's just simply for the benefit of time and allowing that money to work for them  for a greater period of time.  Even with all of the recessions and expansions of recent and distant past, diversified stockholdings  have earned about a 7% real annual rate of return.  Rate of return is extremely important.  An asset earning 3% annually will double in value in 23 years.\n\n[Visual at 569.9s]: The frame shows a person in a suit interacting with a futuristic, transparent tablet. Overlaying the scene is a digital graph with a white line trending upwards and bar graphs indicating growth. Red data points are connected with lines throughout the graph. The horizontal axis has labels for different time periods, and the vertical axis is marked with numerical values. In the corner, the logo \"izzit.org\" is visible. The background is dark with a sleek, technological aesthetic.",
+          "metadata": {
+            "start_time": 550,
+            "timestamp": "09:10",
+            "duration": 30,
+            "end_time": 580
+          },
+          "distance": 0.923069953918457,
+          "timestamp": "09:10"
+        },
+        {
+          "content": "Albert Einstein once stated, the most powerful force in the universe is compound interest.  The best way to take advantage of it is to start saving when you're young and investing  strategically after you have your real-world savings account ready.  Over the course of 20, 30 years of compounding, it's adding hundreds of thousands of dollars.  I'm saying for regular middle-class families, the difference between starting to save at  age 50 and starting to save at age 25 can be hundreds of thousands of dollars.  And that's just simply for the benefit of time and allowing that money to work for them\n\n[Visual at 539.9s]: The video frame shows a man dressed in a suit and tie, sitting in a modern office. He has his hands clasped and appears to be speaking. Behind him is a conference table with a closed laptop and a chair. On the wall, there is a screen displaying charts with numbers, possibly financial or stock data. The logo \"izzit.org\" is visible in the lower right corner. The office setting is contemporary with glass partition walls.",
+          "metadata": {
+            "timestamp": "08:45",
+            "end_time": 555,
+            "start_time": 525,
+            "duration": 30
+          },
+          "distance": 0.9747940301895142,
+          "timestamp": "08:45"
+        },
+        {
+          "content": "When you put time on your side, the leverage they get on that contribution to themselves  because of the time value of money is monumental.  And there's calculators that people can play with to go see, and they never believe the  results.  Simple interest would just work like this.  You have $100, you earn 5%, you now have $105.  And then you're going to make another 5% on that $100.  Now you have $110, the next year $115, the next year $120.  So that 5% is simply being applied to your original $100.\n\n[Visual at 629.9s]: The frame displays a graph comparing simple and compounding interest. The x-axis is labeled \"Years\" ranging from 0 to 25, and the y-axis is labeled \"Money.\" A red line represents the growth of money over time, showing a gradual increase to $225 at 25 years. A hundred-dollar bill is depicted at the start of the axis. The title at the top reads \"Simple vs. Compounding Interest,\" and the logo \"izzit\" is in the bottom right corner.",
+          "metadata": {
+            "duration": 30,
+            "timestamp": "10:00",
+            "end_time": 630,
+            "start_time": 600
+          },
+          "distance": 1.1312808990478516,
+          "timestamp": "10:00"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.5,
+        "temporal_score": 0.7,
+        "final_score": 0.56,
+        "reasoning": "The AI response acknowledges the lack of specific calculations in the video context and correctly emphasizes the importance of starting to save early due to compound interest. However, it fails to provide the exact figures from the ground truth answer, which are crucial for a complete response. The temporal alignment is reasonably good, as the response references timestamps close to the provided time hint.",
+        "accuracy_assessment": "The response is factually correct in its general statements about the benefits of early saving and compound interest, but it lacks the specific numerical comparison provided in the ground truth.",
+        "completeness_assessment": "The response is incomplete as it does not provide the specific savings amounts at age 65 for starting at age 25 versus age 50.",
+        "missing_information": "Specific savings amounts: $606,487 at age 25 vs $65,500 at age 50.",
+        "incorrect_information": "No incorrect information, but lacks specific figures.",
+        "strengths": "The response correctly highlights the importance of starting to save early and the role of compound interest.",
+        "weaknesses": "The response lacks the specific numerical comparison required to fully answer the query.",
+        "score": 0.56
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 559.0,
+        "retrieved_seconds": [
+          550.0,
+          525.0,
+          600.0
+        ],
+        "retrieved_timestamps": [
+          "09:10",
+          "08:45",
+          "10:00"
+        ],
+        "timestamp_proximity_seconds": 9.0,
+        "computed_temporal_alignment_score": 0.7
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:48:40.578032"
+      }
+    },
+    {
+      "question_id": 14,
+      "category": "combined_multimodal",
+      "difficulty": "medium",
+      "answer_type": "short_answer",
+      "video_time_hint": "05:59",
+      "question": "What concept is emphasized as a key part of financial planning involving checking and savings accounts?",
+      "ground_truth": "Paying yourself first by automatically transferring from checking to savings.",
+      "rag_response": "The concept emphasized as a key part of financial planning involving checking and savings accounts is the idea of making savings a fixed expense by setting up automatic transfers from your checking account to your savings account. This is described at timestamp 05:50, where the video discusses the importance of \"paying yourself first\" by having savings automatically deducted from your checking account. This approach is highlighted as a way to reduce financial stress and anxiety, allowing for more freedom to pursue other investment opportunities.",
+      "sources_used": [
+        {
+          "content": "set to send from your checking account to your savings account, or just electronically  off the top.  When you make your savings a fixed expense, it has to come straight out of your checking  account.  You're paying yourself first.  When that's in place, it opens up a lot of freedom to then go do other investment accounts.  This approach will help you live a life with minimal financial stress and anxiety.  It'll help you avoid financial troubles and pitfalls.  As you build some savings, make sure to diversify your investments.\n\n[Visual at 360.0s]: The video frame shows the text \"STEP 2\" at the top in bold, with the phrase \"Save to Build Up Assets\" below it. The background has a subtle, intricate design with decorative elements in the corners, giving it a vintage or formal appearance.",
+          "metadata": {
+            "end_time": 380,
+            "timestamp": "05:50",
+            "start_time": 350,
+            "duration": 30
+          },
+          "distance": 0.7750704288482666,
+          "timestamp": "05:50"
+        },
+        {
+          "content": "I think that has a profound impact on one's stress level, but also just their capacity  for the enjoyment of life.  If people just started with that, the layering of financial priorities in their month-to-month  cash flow planning, I think that would be an immense first step towards financial literacy.  Assets are stuff you own.  Everything from your savings account to a house to a car.  The road to building assets starts with saving.  The best reason I can offer for why even a high school student with a part-time job should\n\n[Visual at 300.0s]: The video frame features a decorative background resembling a banknote. It prominently displays the word \"ASSETS\" followed by the definition: \"Money or Property You Own That Has Value.\" Below this, there's a banner with the text \"FINANCIAL LITERACY.\" The overall design emphasizes financial themes.",
+          "metadata": {
+            "duration": 30,
+            "timestamp": "04:35",
+            "start_time": 275,
+            "end_time": 305
+          },
+          "distance": 0.991672158241272,
+          "timestamp": "04:35"
+        },
+        {
+          "content": "The more you talk about things, the better you understand them.  The more you know, the more you can share.  Successful personal finance is about following sound principles and cultivating them as a  way of life, a manner of living.  You can enjoy financial security even if your earnings are modest, but it will involve  both planning and commitment.  Develop your plan today and resolve to maintain it throughout your life.  Your future self will thank you.\n\n[Visual at 929.9s]: The video frame shows a person wearing a white shirt, writing in a notebook with a pen. A calculator is prominently placed in the foreground, resting on the table. The setting appears to be an office or study environment. In the background, there's a blurred indoor plant. The word \"izzit\" appears in the bottom right corner.",
+          "metadata": {
+            "duration": 27.8599853515625,
+            "timestamp": "15:25",
+            "end_time": 952.8599853515624,
+            "start_time": 925
+          },
+          "distance": 1.0261635780334473,
+          "timestamp": "15:25"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.9,
+        "temporal_score": 0.7,
+        "final_score": 0.84,
+        "reasoning": "The AI response accurately captures the key concept of 'paying yourself first' by setting up automatic transfers from checking to savings accounts, which aligns with the ground truth. It also mentions the timestamp 05:50, which is close to the provided video time hint of 05:59, and the computed temporal alignment score is 0.7. The response is clear, relevant, and well-structured, covering the main idea effectively.",
+        "accuracy_assessment": "The response is factually accurate, correctly identifying the concept of automatic savings transfers as a key part of financial planning.",
+        "completeness_assessment": "The response covers all important aspects of the ground truth, including the concept of 'paying yourself first' and the method of automatic transfers.",
+        "missing_information": "None",
+        "incorrect_information": "None",
+        "strengths": "The response is clear, accurate, and directly addresses the query. It effectively explains the concept and its importance in financial planning.",
+        "weaknesses": "The response could have included more details on how this concept reduces financial stress and allows for investment opportunities, as mentioned in the video.",
+        "score": 0.84
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 359.0,
+        "retrieved_seconds": [
+          350.0,
+          275.0,
+          925.0
+        ],
+        "retrieved_timestamps": [
+          "05:50",
+          "04:35",
+          "15:25"
+        ],
+        "timestamp_proximity_seconds": 9.0,
+        "computed_temporal_alignment_score": 0.7
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:48:45.583990"
+      }
+    },
+    {
+      "question_id": 15,
+      "category": "combined_multimodal",
+      "difficulty": "medium",
+      "answer_type": "factual",
+      "video_time_hint": "03:39",
+      "question": "What is the 50-30-20 rule mentioned in the video?",
+      "ground_truth": "50% of income for bills and housing, 30% for debt or savings, 20% for entertainment.",
+      "rag_response": "The 50-30-20 rule mentioned in the video is a budgeting guideline that suggests dividing your monthly income into three categories: 50% for bills and housing, 30% for finances such as paying off debt or saving, and the final 20% for entertainment or personal activities. This rule is discussed at timestamp 03:20, where it is suggested as an easy way to ensure that fixed expenses are lower than the income coming in. The visual at 210.0 seconds supports this explanation by illustrating budgeting basics with a focus on ensuring \"Money In\" is greater than \"Money Out.\"",
+      "sources_used": [
+        {
+          "content": "They have $3,000 that comes in, and they have $2,500 of expenses.  They need that fixed expenses, the stuff they have to, your rent, your car payment, whatever  the case may be.  They need that number to be lower than what's coming in.  I think the easiest way is the 50-30-20 rule, which is 50% of your monthly income goes towards  bills and housing, 30% goes towards finances, which is paying off debt or saving, and the  final 20 goes towards entertainment or going out for things that you like to do.\n\n[Visual at 210.0s]: The image illustrates budgeting basics, featuring a check labeled \"Money In\" for $3,000 and a \"Monthly Bills\" note labeled \"Money Out\" showing $2,500 owed. An arrow indicates that \"Money In\" must be greater than \"Money Out,\" emphasizing financial balance. The text stresses this point with the phrase “MUST BE GREATER THAN\" in bold red.",
+          "metadata": {
+            "start_time": 200,
+            "timestamp": "03:20",
+            "end_time": 230,
+            "duration": 30
+          },
+          "distance": 1.1353294849395752,
+          "timestamp": "03:20"
+        },
+        {
+          "content": "Do you even know where all your money goes?  Many people don't.  If I could only teach to young people today just one financial literacy skill, a necessity  that people understand, is to construct their own financial budget and how they execute  upon that.  What I mean by this is to understand that there are fixed expenses.  They have $3,000 that comes in, and they have $2,500 of expenses.  They need that fixed expenses, the stuff they have to, your rent, your car payment, whatever\n\n[Visual at 180.0s]: At timestamp 180.0 seconds, the video frame shows a person in a red plaid shirt sitting at a table. They are holding a pen and looking at documents in front of a laptop. The right side of the frame features an image of a dollar bill, partially visible with the word “LEGACY” printed on it. The setting appears to be a home environment, with stairs and framed pictures in the background.",
+          "metadata": {
+            "timestamp": "02:55",
+            "duration": 30,
+            "end_time": 205,
+            "start_time": 175
+          },
+          "distance": 1.1529691219329834,
+          "timestamp": "02:55"
+        },
+        {
+          "content": "First one there, last one to leave, not texting while on the job.  These types of choices help differentiate you from others, and they create value for  you in the job market.  Remember, in the real world, you don't get paid for effort, but rather when you create  value for others.  And managing that money is just as important as earning it.  Expenses are money going out.  How do you spend the money you've earned?  Do you even know where all your money goes?  Many people don't.  If I could only teach to young people today just one financial literacy skill, a necessity\n\n[Visual at 180.0s]: At timestamp 180.0 seconds, the video frame shows a person in a red plaid shirt sitting at a table. They are holding a pen and looking at documents in front of a laptop. The right side of the frame features an image of a dollar bill, partially visible with the word “LEGACY” printed on it. The setting appears to be a home environment, with stairs and framed pictures in the background.",
+          "metadata": {
+            "start_time": 150,
+            "end_time": 180,
+            "timestamp": "02:30",
+            "duration": 30
+          },
+          "distance": 1.154649257659912,
+          "timestamp": "02:30"
+        }
+      ],
+      "evaluation": {
+        "content_score": 1.0,
+        "temporal_score": 0.3666666666666667,
+        "final_score": 0.776,
+        "reasoning": "The AI response accurately describes the 50-30-20 rule, covering all key aspects mentioned in the ground truth. It also provides additional context about the rule's purpose and mentions a visual aid from the video. The temporal alignment is not perfect but is reasonably close to the provided time hint.",
+        "accuracy_assessment": "The response is factually accurate, correctly explaining the 50-30-20 rule as a budgeting guideline.",
+        "completeness_assessment": "The response is complete, covering all important aspects of the rule as described in the ground truth.",
+        "missing_information": "None",
+        "incorrect_information": "None",
+        "strengths": "The response is clear, well-structured, and provides a comprehensive explanation of the 50-30-20 rule. It also includes relevant context about the video's content.",
+        "weaknesses": "The temporal alignment could be improved to better match the video time hint.",
+        "score": 0.776
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 219.0,
+        "retrieved_seconds": [
+          200.0,
+          175.0,
+          150.0
+        ],
+        "retrieved_timestamps": [
+          "03:20",
+          "02:55",
+          "02:30"
+        ],
+        "timestamp_proximity_seconds": 19.0,
+        "computed_temporal_alignment_score": 0.3666666666666667
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:48:50.120763"
+      }
+    },
+    {
+      "question_id": 16,
+      "category": "audio_content",
+      "difficulty": "medium",
+      "answer_type": "text",
+      "video_time_hint": "13:19",
+      "question": "What financial challenge is mentioned as being significant for young people, according to the transcript?",
+      "ground_truth": "Avoidance of credit card debt.",
+      "rag_response": "According to the transcript, a significant financial challenge for young people is understanding and constructing their own financial budget, particularly in managing fixed expenses. At 02:55, the video emphasizes the importance of knowing where their money goes and highlights the necessity for young people to understand their fixed expenses, such as rent and car payments, in relation to their income. This skill is presented as a crucial aspect of financial literacy that many people lack.",
+      "sources_used": [
+        {
+          "content": "Do you even know where all your money goes?  Many people don't.  If I could only teach to young people today just one financial literacy skill, a necessity  that people understand, is to construct their own financial budget and how they execute  upon that.  What I mean by this is to understand that there are fixed expenses.  They have $3,000 that comes in, and they have $2,500 of expenses.  They need that fixed expenses, the stuff they have to, your rent, your car payment, whatever\n\n[Visual at 180.0s]: At timestamp 180.0 seconds, the video frame shows a person in a red plaid shirt sitting at a table. They are holding a pen and looking at documents in front of a laptop. The right side of the frame features an image of a dollar bill, partially visible with the word “LEGACY” printed on it. The setting appears to be a home environment, with stairs and framed pictures in the background.",
+          "metadata": {
+            "start_time": 175,
+            "timestamp": "02:55",
+            "duration": 30,
+            "end_time": 205
+          },
+          "distance": 0.934956967830658,
+          "timestamp": "02:55"
+        },
+        {
+          "content": "Are they maxing out credit cards and living paycheck to paycheck?  Are they saving for unexpected expenses?  Can you be financially secure even if you don't make a lot of money?  Can ordinary folks invest in the stock market with manageable risk?  The answers to these questions are the beginning of a checklist for what we call financial  literacy.  When you talk about the checklist of things that people need to understand to be considered  financially literate, I think it delves into a number of categories.\n\n[Visual at 30.0s]: In the video frame, a person is speaking while gesturing with their hands. They are wearing a blue shirt and standing by a window. Behind them, there's a view of a bridge and green hills, indicating an outdoor urban environment. The bottom right corner has the text \"izzit.org.\"",
+          "metadata": {
+            "timestamp": "00:25",
+            "duration": 30,
+            "end_time": 55,
+            "start_time": 25
+          },
+          "distance": 0.9873107075691223,
+          "timestamp": "00:25"
+        },
+        {
+          "content": "Maximize those earning opportunities.  Save to build up assets, things you own.  Put together a financial plan and limit your expenses and liabilities to things that increase  assets or your ability to earn an income.  Most people don't need an education or know how to buy more pizza or go out with their  friends more, but it takes education and it takes sacrifice, character traits if one's  going to really learn the practice of saving, goal setting, budgeting, things of that nature.  I think the biggest thing with people not knowing about the financial market or not\n\n[Visual at 899.9s]: A man in a suit is speaking in a conference room. He is wearing glasses and gesturing with his hands. Behind him, there's a large screen displaying charts or data. A laptop lies on the table. The logo \"izzit.org\" is visible in the bottom right corner.",
+          "metadata": {
+            "end_time": 905,
+            "start_time": 875,
+            "duration": 30,
+            "timestamp": "14:35"
+          },
+          "distance": 1.0365872383117676,
+          "timestamp": "14:35"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.2,
+        "temporal_score": 0.0,
+        "final_score": 0.14,
+        "reasoning": "The AI response does not accurately reflect the ground truth answer, which is about avoiding credit card debt. Instead, it discusses budgeting and managing fixed expenses, which is not mentioned in the ground truth. The temporal alignment is poor as the AI response references a timestamp far from the provided time hint.",
+        "accuracy_assessment": "The response is factually incorrect regarding the specific financial challenge mentioned in the ground truth.",
+        "completeness_assessment": "The response does not cover the key aspect of the ground truth, which is credit card debt avoidance.",
+        "missing_information": "Avoidance of credit card debt.",
+        "incorrect_information": "Understanding and constructing a financial budget, managing fixed expenses.",
+        "strengths": "The response is clear and well-structured.",
+        "weaknesses": "The response fails to address the correct financial challenge and is temporally misaligned with the provided hint.",
+        "score": 0.14
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 799.0,
+        "retrieved_seconds": [
+          175.0,
+          25.0,
+          875.0
+        ],
+        "retrieved_timestamps": [
+          "02:55",
+          "00:25",
+          "14:35"
+        ],
+        "timestamp_proximity_seconds": 76.0,
+        "computed_temporal_alignment_score": 0.0
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:48:54.618176"
+      }
+    },
+    {
+      "question_id": 17,
+      "category": "combined_multimodal",
+      "difficulty": "medium",
+      "answer_type": "explanatory",
+      "video_time_hint": "12:19",
+      "question": "What are the potential pitfalls of borrowing money for non-asset purchases?",
+      "ground_truth": "It can lead to financial anxiety and increased interest payments, with no assets to show for it.",
+      "rag_response": "The video discusses the potential pitfalls of borrowing money for non-asset purchases at several points. At 12:30, it highlights that borrowing to buy things that will soon be of little value, such as using student loans for spring break or maxing out credit cards, can lead to financial anxiety. This is because such spending decreases your wealth and results in large interest payments on consumed items. At 12:55, it further explains that paying for vacations, surfboards, clothes shopping, and nights out with credit means the asset is gone, but the debt remains, making you poorer. The avoidance of credit card debt early on is emphasized as a significant benefit for young people, as unwinding significant credit card debt can be debilitating when trying to progress in adult life.",
+      "sources_used": [
+        {
+          "content": "into a career, into a future, to education.  But borrowing can be bad.  When you borrow to buy things that will soon be of little value, use student loans to go  on spring break, or max out credit cards only to pay the minimum amount due.  When you recklessly spend more than you earn, your financial anxiety will build as your  wealth declines and you make large interest payments on items you've already consumed.  As a general rule, paying for your vacations and your surfboards and your clothes shopping  and your nights out with your friends with credit, well clearly the asset is gone.\n\n[Visual at 779.9s]: A man in a suit and tie is speaking in an office setting. He has glasses and a beard. Behind him, a screen displays colored data, possibly related to stock markets or financial information. The logo \"izzit.org\" is visible in the bottom right corner.",
+          "metadata": {
+            "timestamp": "12:30",
+            "duration": 30,
+            "end_time": 780,
+            "start_time": 750
+          },
+          "distance": 0.9395830631256104,
+          "timestamp": "12:30"
+        },
+        {
+          "content": "As a general rule, paying for your vacations and your surfboards and your clothes shopping  and your nights out with your friends with credit, well clearly the asset is gone.  You have zero of asset, but you still have the debit.  So all you're doing is making yourself poorer by doing that.  The avoidance of credit card debt early on is probably one of the great blessings a young  person can ever give themselves.  It's very debilitating to have to unwind significant credit card debt when you're really trying  to get ahead and move forward in your adult life.\n\n[Visual at 779.9s]: A man in a suit and tie is speaking in an office setting. He has glasses and a beard. Behind him, a screen displays colored data, possibly related to stock markets or financial information. The logo \"izzit.org\" is visible in the bottom right corner.",
+          "metadata": {
+            "timestamp": "12:55",
+            "duration": 30,
+            "start_time": 775,
+            "end_time": 805
+          },
+          "distance": 1.102030634880066,
+          "timestamp": "12:55"
+        },
+        {
+          "content": "And so that's why compounding carries with it just a real special force mathematically.  I think that there is really no financial literacy when people don't understand time  value of money.  Liabilities are debts you owe.  The time value of money can also work against you.  A lot of people get into financial trouble by constantly spending more than they earn.  Credit is readily available today.  That's both good and bad.  It's good because credit can enhance your ability to undertake attractive investments\n\n[Visual at 659.9s]: The video frame shows a man in a suit, seated in an office setting. He appears to be mid-sentence, gesturing with his hands. In the background, there's a screen displaying charts or data. The room has modern, professional decor, with a glass wall featuring a geometric pattern. The \"izzit.org\" logo is visible in the bottom right corner.",
+          "metadata": {
+            "start_time": 650,
+            "timestamp": "10:50",
+            "end_time": 680,
+            "duration": 30
+          },
+          "distance": 1.13947331905365,
+          "timestamp": "10:50"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.9,
+        "temporal_score": 0.6333333333333333,
+        "final_score": 0.82,
+        "reasoning": "The AI response accurately identifies the financial anxiety and increased interest payments associated with borrowing for non-asset purchases, aligning well with the ground truth. It provides additional examples and context, enhancing completeness and relevance. The temporal alignment is reasonably close to the provided hint, contributing to a solid overall score.",
+        "accuracy_assessment": "The response is factually accurate, correctly identifying the financial risks of borrowing for non-asset purchases.",
+        "completeness_assessment": "The response covers all important aspects of the ground truth and adds relevant examples, making it comprehensive.",
+        "missing_information": "None",
+        "incorrect_information": "None",
+        "strengths": "The response is clear, well-structured, and provides relevant examples that enhance understanding. It directly addresses the query and aligns well with the ground truth.",
+        "weaknesses": "While the temporal alignment is good, it could be slightly improved to match the exact hint more closely.",
+        "score": 0.82
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 739.0,
+        "retrieved_seconds": [
+          750.0,
+          775.0,
+          650.0
+        ],
+        "retrieved_timestamps": [
+          "12:30",
+          "12:55",
+          "10:50"
+        ],
+        "timestamp_proximity_seconds": 11.0,
+        "computed_temporal_alignment_score": 0.6333333333333333
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:49:00.017847"
+      }
+    },
+    {
+      "question_id": 18,
+      "category": "combined_multimodal",
+      "difficulty": "medium",
+      "answer_type": "open-ended",
+      "video_time_hint": "09:19",
+      "question": "What is the financial impact of starting to save for retirement at age 25 versus age 50?",
+      "ground_truth": "Starting at age 25 results in $606,487, while starting at age 50 results in $65,500, assuming $2,000 saved per year at 8% interest.",
+      "rag_response": "The financial impact of starting to save for retirement at age 25 versus age 50 is significant due to the power of compound interest. At 08:45, the video explains that starting to save at age 25 rather than age 50 can result in a difference of hundreds of thousands of dollars over time. This is primarily because starting earlier allows more time for the money to compound and grow. The video emphasizes that even for regular middle-class families, the benefit of time is crucial in allowing their money to work for them over a longer period.",
+      "sources_used": [
+        {
+          "content": "Albert Einstein once stated, the most powerful force in the universe is compound interest.  The best way to take advantage of it is to start saving when you're young and investing  strategically after you have your real-world savings account ready.  Over the course of 20, 30 years of compounding, it's adding hundreds of thousands of dollars.  I'm saying for regular middle-class families, the difference between starting to save at  age 50 and starting to save at age 25 can be hundreds of thousands of dollars.  And that's just simply for the benefit of time and allowing that money to work for them\n\n[Visual at 539.9s]: The video frame shows a man dressed in a suit and tie, sitting in a modern office. He has his hands clasped and appears to be speaking. Behind him is a conference table with a closed laptop and a chair. On the wall, there is a screen displaying charts with numbers, possibly financial or stock data. The logo \"izzit.org\" is visible in the lower right corner. The office setting is contemporary with glass partition walls.",
+          "metadata": {
+            "duration": 30,
+            "start_time": 525,
+            "end_time": 555,
+            "timestamp": "08:45"
+          },
+          "distance": 0.8846149444580078,
+          "timestamp": "08:45"
+        },
+        {
+          "content": "age 50 and starting to save at age 25 can be hundreds of thousands of dollars.  And that's just simply for the benefit of time and allowing that money to work for them  for a greater period of time.  Even with all of the recessions and expansions of recent and distant past, diversified stockholdings  have earned about a 7% real annual rate of return.  Rate of return is extremely important.  An asset earning 3% annually will double in value in 23 years.\n\n[Visual at 569.9s]: The frame shows a person in a suit interacting with a futuristic, transparent tablet. Overlaying the scene is a digital graph with a white line trending upwards and bar graphs indicating growth. Red data points are connected with lines throughout the graph. The horizontal axis has labels for different time periods, and the vertical axis is marked with numerical values. In the corner, the logo \"izzit.org\" is visible. The background is dark with a sleek, technological aesthetic.",
+          "metadata": {
+            "timestamp": "09:10",
+            "end_time": 580,
+            "start_time": 550,
+            "duration": 30
+          },
+          "distance": 0.896651029586792,
+          "timestamp": "09:10"
+        },
+        {
+          "content": "The road to building assets starts with saving.  The best reason I can offer for why even a high school student with a part-time job should  start saving to some degree is just the habit.  It's habit forming.  I believe that there is something to be said for the merit of just getting in the practice  of putting aside $5 a week, $10 a week, whatever the number may be.  Save regularly for unexpected expenditures.  You know that your car will need a repair.  Your cell phone may get stolen, and you may fall ill.\n\n[Visual at 330.0s]: A person wearing a hoodie and glasses is sitting down and using a smartphone. They are in front of a desk with multiple monitors displaying green text and graphics. There are two speakers positioned on either side of the monitors. The environment suggests a tech or hacker theme. The \"izzit.org\" logo appears in the bottom right corner.",
+          "metadata": {
+            "start_time": 300,
+            "duration": 30,
+            "timestamp": "05:00",
+            "end_time": 330
+          },
+          "distance": 1.1647050380706787,
+          "timestamp": "05:00"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.6,
+        "temporal_score": 0.7,
+        "final_score": 0.63,
+        "reasoning": "The AI response correctly identifies the significant financial impact of starting to save earlier due to compound interest, which aligns with the ground truth. However, it lacks specific numerical details provided in the ground truth, such as the exact amounts saved by starting at different ages. The temporal alignment is reasonably good, with the AI's timestamp being close to the provided hint.",
+        "accuracy_assessment": "The response is factually correct in explaining the concept of compound interest and its impact on savings over time.",
+        "completeness_assessment": "The response lacks specific numerical details that are present in the ground truth, which affects its completeness.",
+        "missing_information": "Exact amounts saved by starting at age 25 ($606,487) and age 50 ($65,500), and the assumption of $2,000 saved per year at 8% interest.",
+        "incorrect_information": "None",
+        "strengths": "The response clearly explains the concept of compound interest and its importance in retirement savings. It also aligns well with the temporal context provided.",
+        "weaknesses": "The response lacks specific numerical details that would provide a more complete answer. It could be improved by including the exact figures from the ground truth.",
+        "score": 0.63
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 559.0,
+        "retrieved_seconds": [
+          525.0,
+          550.0,
+          300.0
+        ],
+        "retrieved_timestamps": [
+          "08:45",
+          "09:10",
+          "05:00"
+        ],
+        "timestamp_proximity_seconds": 9.0,
+        "computed_temporal_alignment_score": 0.7
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:49:05.168321"
+      }
+    },
+    {
+      "question_id": 19,
+      "category": "combined_multimodal",
+      "difficulty": "medium",
+      "answer_type": "text",
+      "video_time_hint": "01:19",
+      "question": "What is considered the starting point for financial literacy?",
+      "ground_truth": "Income, meaning the money you have coming in.",
+      "rag_response": "The starting point for financial literacy, as discussed in the video, involves understanding basic financial concepts and managing everyday financial activities. At 00:25, the video introduces the idea of financial literacy by posing questions about credit card usage, saving for unexpected expenses, and investing with manageable risk. This sets the stage for what is considered essential knowledge for financial literacy.\n\nAt 00:50, the video elaborates on the checklist for financial literacy, emphasizing the importance of understanding basic financial living, such as debt management (credit card, mortgage, car payments), budgeting, and the flow of money in and out. These are foundational elements that, while they may seem basic, are crucial for avoiding financial stress and ensuring financial security.\n\nFinally, at 04:35, the video suggests that starting with the layering of financial priorities in month-to-month cash flow planning is an immense first step towards financial literacy. This involves building assets, which begins with saving, and is highlighted as a critical aspect of financial literacy. The visual at this timestamp reinforces the concept by defining \"assets\" and linking it to financial literacy.",
+      "sources_used": [
+        {
+          "content": "Are they maxing out credit cards and living paycheck to paycheck?  Are they saving for unexpected expenses?  Can you be financially secure even if you don't make a lot of money?  Can ordinary folks invest in the stock market with manageable risk?  The answers to these questions are the beginning of a checklist for what we call financial  literacy.  When you talk about the checklist of things that people need to understand to be considered  financially literate, I think it delves into a number of categories.\n\n[Visual at 30.0s]: In the video frame, a person is speaking while gesturing with their hands. They are wearing a blue shirt and standing by a window. Behind them, there's a view of a bridge and green hills, indicating an outdoor urban environment. The bottom right corner has the text \"izzit.org.\"",
+          "metadata": {
+            "end_time": 55,
+            "start_time": 25,
+            "timestamp": "00:25",
+            "duration": 30
+          },
+          "distance": 0.7241055965423584,
+          "timestamp": "00:25"
+        },
+        {
+          "content": "When you talk about the checklist of things that people need to understand to be considered  financially literate, I think it delves into a number of categories.  It numbers into your basic, everyday financial living, the basics of debt and understanding  just sort of what credit card debt means, what mortgage debt means, what a car payment  means, budgeting, understanding money in, money out.  It's stuff that really sometimes can seem very basic, but clearly is not.  If you're not financially literate, then you have to worry about your spending.\n\n[Visual at 60.0s]: The video frame shows a man in a suit and tie sitting in an office setting, gesturing with his right hand. In the background, there is a screen displaying colorful charts or data, likely stock market information. The setting appears formal, with a conference table and a laptop on it. The logo \"izzit.org\" is visible in the bottom right corner.",
+          "metadata": {
+            "end_time": 80,
+            "timestamp": "00:50",
+            "start_time": 50,
+            "duration": 30
+          },
+          "distance": 0.7544541358947754,
+          "timestamp": "00:50"
+        },
+        {
+          "content": "I think that has a profound impact on one's stress level, but also just their capacity  for the enjoyment of life.  If people just started with that, the layering of financial priorities in their month-to-month  cash flow planning, I think that would be an immense first step towards financial literacy.  Assets are stuff you own.  Everything from your savings account to a house to a car.  The road to building assets starts with saving.  The best reason I can offer for why even a high school student with a part-time job should\n\n[Visual at 300.0s]: The video frame features a decorative background resembling a banknote. It prominently displays the word \"ASSETS\" followed by the definition: \"Money or Property You Own That Has Value.\" Below this, there's a banner with the text \"FINANCIAL LITERACY.\" The overall design emphasizes financial themes.",
+          "metadata": {
+            "end_time": 305,
+            "timestamp": "04:35",
+            "start_time": 275,
+            "duration": 30
+          },
+          "distance": 0.7553752660751343,
+          "timestamp": "04:35"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.5,
+        "temporal_score": 0.033333333333333326,
+        "final_score": 0.3666666666666667,
+        "reasoning": "The AI response provides a broad overview of financial literacy concepts but does not directly address the specific starting point mentioned in the ground truth, which is 'income'. The response includes relevant information about financial literacy but lacks focus on the initial aspect of income. The temporal alignment is poor as the timestamps provided do not closely match the video time hint.",
+        "accuracy_assessment": "The information provided is factually correct but does not directly answer the query about the starting point for financial literacy.",
+        "completeness_assessment": "The response covers various aspects of financial literacy but misses the specific starting point of 'income' as mentioned in the ground truth.",
+        "missing_information": "The specific mention of 'income' as the starting point for financial literacy.",
+        "incorrect_information": "None",
+        "strengths": "The response is clear and well-structured, providing a comprehensive overview of financial literacy concepts.",
+        "weaknesses": "The response lacks direct relevance to the query by not mentioning 'income' as the starting point. Temporal alignment is also weak.",
+        "score": 0.3666666666666667
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 79.0,
+        "retrieved_seconds": [
+          25.0,
+          50.0,
+          275.0
+        ],
+        "retrieved_timestamps": [
+          "00:25",
+          "00:50",
+          "04:35"
+        ],
+        "timestamp_proximity_seconds": 29.0,
+        "computed_temporal_alignment_score": 0.033333333333333326
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:49:11.993305"
+      }
+    },
+    {
+      "question_id": 20,
+      "category": "combined_multimodal",
+      "difficulty": "medium",
+      "answer_type": "text",
+      "video_time_hint": "05:19",
+      "question": "What is the advice given for handling unexpected expenditures?",
+      "ground_truth": "Save regularly and set up an automatic savings transfer.",
+      "rag_response": "The advice given for handling unexpected expenditures is to save regularly and set up a savings account specifically for these situations. At 05:25, the video suggests that you should anticipate potential unexpected costs, such as car repairs, a stolen cell phone, or illness. The speaker recommends setting up a savings account where money is automatically transferred from your paycheck. This way, the money is out of sight and less likely to be spent impulsively. The process involves having your bank account automatically move a certain amount from your checking account to your savings account each time you receive a paycheck. This strategy helps ensure that you are prepared for unexpected expenses without having to rely on your regular budget.",
+      "sources_used": [
+        {
+          "content": "They have $3,000 that comes in, and they have $2,500 of expenses.  They need that fixed expenses, the stuff they have to, your rent, your car payment, whatever  the case may be.  They need that number to be lower than what's coming in.  I think the easiest way is the 50-30-20 rule, which is 50% of your monthly income goes towards  bills and housing, 30% goes towards finances, which is paying off debt or saving, and the  final 20 goes towards entertainment or going out for things that you like to do.\n\n[Visual at 210.0s]: The image illustrates budgeting basics, featuring a check labeled \"Money In\" for $3,000 and a \"Monthly Bills\" note labeled \"Money Out\" showing $2,500 owed. An arrow indicates that \"Money In\" must be greater than \"Money Out,\" emphasizing financial balance. The text stresses this point with the phrase “MUST BE GREATER THAN\" in bold red.",
+          "metadata": {
+            "timestamp": "03:20",
+            "duration": 30,
+            "start_time": 200,
+            "end_time": 230
+          },
+          "distance": 1.061842918395996,
+          "timestamp": "03:20"
+        },
+        {
+          "content": "Save regularly for unexpected expenditures.  You know that your car will need a repair.  Your cell phone may get stolen, and you may fall ill.  I like to set up a savings account so I don't see that money, because if I see it, then  I will spend it.  So each paycheck, I take out a certain amount of money towards my bill for my car insurance  at the end of the year, and it's automatically moved to the savings account.  So that your paycheck hits your account, and then automatically you have your bank account  set to send from your checking account to your savings account, or just electronically  off the top.\n\n[Visual at 330.0s]: A person wearing a hoodie and glasses is sitting down and using a smartphone. They are in front of a desk with multiple monitors displaying green text and graphics. There are two speakers positioned on either side of the monitors. The environment suggests a tech or hacker theme. The \"izzit.org\" logo appears in the bottom right corner.",
+          "metadata": {
+            "duration": 30,
+            "end_time": 355,
+            "start_time": 325,
+            "timestamp": "05:25"
+          },
+          "distance": 1.1099739074707031,
+          "timestamp": "05:25"
+        },
+        {
+          "content": "Do you even know where all your money goes?  Many people don't.  If I could only teach to young people today just one financial literacy skill, a necessity  that people understand, is to construct their own financial budget and how they execute  upon that.  What I mean by this is to understand that there are fixed expenses.  They have $3,000 that comes in, and they have $2,500 of expenses.  They need that fixed expenses, the stuff they have to, your rent, your car payment, whatever\n\n[Visual at 180.0s]: At timestamp 180.0 seconds, the video frame shows a person in a red plaid shirt sitting at a table. They are holding a pen and looking at documents in front of a laptop. The right side of the frame features an image of a dollar bill, partially visible with the word “LEGACY” printed on it. The setting appears to be a home environment, with stairs and framed pictures in the background.",
+          "metadata": {
+            "start_time": 175,
+            "timestamp": "02:55",
+            "duration": 30,
+            "end_time": 205
+          },
+          "distance": 1.171440601348877,
+          "timestamp": "02:55"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.9,
+        "temporal_score": 0.8,
+        "final_score": 0.87,
+        "reasoning": "The AI response accurately captures the main advice of saving regularly and setting up an automatic savings transfer, which aligns well with the ground truth. It also provides additional context about the types of unexpected expenditures and the mechanism of automatic transfers, enhancing completeness. The temporal alignment is strong, with the mentioned timestamp being very close to the video time hint.",
+        "accuracy_assessment": "The response is factually accurate, correctly describing the advice given in the ground truth.",
+        "completeness_assessment": "The response covers all important aspects of the ground truth and adds useful context about potential unexpected costs and the process of setting up automatic transfers.",
+        "missing_information": "None",
+        "incorrect_information": "None",
+        "strengths": "The response is clear, well-structured, and provides additional context that enhances understanding. It accurately reflects the advice given in the ground truth.",
+        "weaknesses": "The response could be slightly more concise by focusing more directly on the core advice without additional examples, though these do add value.",
+        "score": 0.87
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 319.0,
+        "retrieved_seconds": [
+          200.0,
+          325.0,
+          175.0
+        ],
+        "retrieved_timestamps": [
+          "03:20",
+          "05:25",
+          "02:55"
+        ],
+        "timestamp_proximity_seconds": 6.0,
+        "computed_temporal_alignment_score": 0.8
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:49:17.266217"
+      }
+    },
+    {
+      "question_id": 21,
+      "category": "combined_multimodal",
+      "difficulty": "medium",
+      "answer_type": "list",
+      "video_time_hint": "00:59",
+      "question": "What financial topics are considered essential for financial literacy according to the discussion?",
+      "ground_truth": "Budgeting, understanding debt, credit card and mortgage debt, car payments, money management.",
+      "rag_response": "The video discusses several financial topics that are considered essential for financial literacy. At 00:25, the video introduces the concept of financial literacy by posing questions about credit card usage, saving for unexpected expenses, financial security on a limited income, and investing in the stock market with manageable risk. These questions form the beginning of a checklist for financial literacy.\n\nAt 00:50, the video elaborates on the checklist, mentioning the importance of understanding everyday financial living, debt (including credit card, mortgage, and car payments), budgeting, and the balance of money in and out. These are described as basic yet crucial elements of financial literacy.\n\nBy 01:15, the discussion expands to include income, emphasizing the importance of understanding where your money comes from and how to maximize it through career choices, using the law of comparative advantage. The visual at this timestamp also highlights four key topics on a board titled \"Financial Literacy Chapters\": Income, Expenses, Assets, and Liability, with \"Income\" specifically highlighted in green. These topics are framed as fundamental components of financial literacy.",
+      "sources_used": [
+        {
+          "content": "Are they maxing out credit cards and living paycheck to paycheck?  Are they saving for unexpected expenses?  Can you be financially secure even if you don't make a lot of money?  Can ordinary folks invest in the stock market with manageable risk?  The answers to these questions are the beginning of a checklist for what we call financial  literacy.  When you talk about the checklist of things that people need to understand to be considered  financially literate, I think it delves into a number of categories.\n\n[Visual at 30.0s]: In the video frame, a person is speaking while gesturing with their hands. They are wearing a blue shirt and standing by a window. Behind them, there's a view of a bridge and green hills, indicating an outdoor urban environment. The bottom right corner has the text \"izzit.org.\"",
+          "metadata": {
+            "end_time": 55,
+            "timestamp": "00:25",
+            "duration": 30,
+            "start_time": 25
+          },
+          "distance": 0.6752397418022156,
+          "timestamp": "00:25"
+        },
+        {
+          "content": "When you talk about the checklist of things that people need to understand to be considered  financially literate, I think it delves into a number of categories.  It numbers into your basic, everyday financial living, the basics of debt and understanding  just sort of what credit card debt means, what mortgage debt means, what a car payment  means, budgeting, understanding money in, money out.  It's stuff that really sometimes can seem very basic, but clearly is not.  If you're not financially literate, then you have to worry about your spending.\n\n[Visual at 60.0s]: The video frame shows a man in a suit and tie sitting in an office setting, gesturing with his right hand. In the background, there is a screen displaying colorful charts or data, likely stock market information. The setting appears formal, with a conference table and a laptop on it. The logo \"izzit.org\" is visible in the bottom right corner.",
+          "metadata": {
+            "end_time": 80,
+            "timestamp": "00:50",
+            "duration": 30,
+            "start_time": 50
+          },
+          "distance": 0.6956599950790405,
+          "timestamp": "00:50"
+        },
+        {
+          "content": "means, budgeting, understanding money in, money out.  It's stuff that really sometimes can seem very basic, but clearly is not.  If you're not financially literate, then you have to worry about your spending.  You have to worry if when you retire, you can meet your goals.  It all starts with income.  Income means the money you have coming in.  How do you make your money?  The law of comparative advantage comes in handy when making career choices.  Figure out what you do well and enjoy that others value highly.  I've worked very hard and built a successful business, and I don't have to worry anymore\n\n[Visual at 90.0s]: The video frame shows a dark board titled \"Financial Literacy Chapters.\" Listed on the board are four items underlined as topics: \n\n1. **INCOME** (highlighted in green)\n2. EXPENSES\n3. ASSETS\n4. LIABILITY\n\nThe design is surrounded by dollar bill elements, including decorative scrollwork and part of a pyramid with an eye.",
+          "metadata": {
+            "start_time": 75,
+            "end_time": 105,
+            "timestamp": "01:15",
+            "duration": 30
+          },
+          "distance": 0.814786970615387,
+          "timestamp": "01:15"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.9,
+        "temporal_score": 0.7,
+        "final_score": 0.84,
+        "reasoning": "The AI response accurately covers most of the essential financial topics mentioned in the ground truth, such as budgeting, debt, and money management. It also adds relevant details about income and expenses, which are aligned with the concept of financial literacy. The temporal alignment is strong, with the timestamps closely matching the video time hint.",
+        "accuracy_assessment": "The response is factually accurate, mentioning key financial literacy topics like budgeting, debt, and money management.",
+        "completeness_assessment": "The response is mostly complete, covering the majority of the essential topics. However, it does not explicitly mention 'money management' as a separate topic.",
+        "missing_information": "Explicit mention of 'money management' as a separate topic.",
+        "incorrect_information": "None",
+        "strengths": "The response is well-structured, clear, and covers a broad range of relevant topics. It also aligns well with the provided timestamps.",
+        "weaknesses": "It could improve by explicitly mentioning 'money management' as a distinct topic to fully match the ground truth.",
+        "score": 0.84
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 59.0,
+        "retrieved_seconds": [
+          25.0,
+          50.0,
+          75.0
+        ],
+        "retrieved_timestamps": [
+          "00:25",
+          "00:50",
+          "01:15"
+        ],
+        "timestamp_proximity_seconds": 9.0,
+        "computed_temporal_alignment_score": 0.7
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:49:24.198629"
+      }
+    },
+    {
+      "question_id": 22,
+      "category": "combined_multimodal",
+      "difficulty": "medium",
+      "answer_type": "text",
+      "video_time_hint": "10:39",
+      "question": "What does compounding interest mean in financial terms?",
+      "ground_truth": "Compounding interest means that interest is applied to the new total each year, not just the original amount.",
+      "rag_response": "Compounding interest in financial terms refers to the process where the interest earned on an initial amount, such as $100, is added to the principal, and then future interest calculations are made on the new total. At 10:25, the video explains that compounding means your initial $100 grows to $105 in the first year with a 5% interest rate. The next year, the 5% interest is applied to $105, resulting in a new total of $111. This process continues, with each year's interest being calculated on the accumulated amount rather than just the original principal. This demonstrates how compounding can cause the numbers to \"break apart from the original denominator of the money,\" highlighting its powerful mathematical effect over time.\n\nAdditionally, at 10:50, the video emphasizes the importance of understanding the time value of money, which is crucial for financial literacy. Compounding interest leverages this concept by growing the investment exponentially over time, as opposed to simple interest, which only applies the interest rate to the original principal each year (as explained at 10:00). The visual at 629.9 seconds further illustrates this concept by comparing the growth of money over time with simple versus compounding interest, showing a more significant increase with compounding interest.",
+      "sources_used": [
+        {
+          "content": "So that 5% is simply being applied to your original $100.  Compounding means that your $100 goes into $105 for the first year, but then 5% gets  applied to $105.  And let's say that number's $111, and then it gets applied to that.  So the numbers start to break apart from the original denominator of the money.  And so that's why compounding carries with it just a real special force mathematically.  I think that there is really no financial literacy when people don't understand time\n\n[Visual at 629.9s]: The frame displays a graph comparing simple and compounding interest. The x-axis is labeled \"Years\" ranging from 0 to 25, and the y-axis is labeled \"Money.\" A red line represents the growth of money over time, showing a gradual increase to $225 at 25 years. A hundred-dollar bill is depicted at the start of the axis. The title at the top reads \"Simple vs. Compounding Interest,\" and the logo \"izzit\" is in the bottom right corner.",
+          "metadata": {
+            "end_time": 655,
+            "duration": 30,
+            "start_time": 625,
+            "timestamp": "10:25"
+          },
+          "distance": 0.6461753845214844,
+          "timestamp": "10:25"
+        },
+        {
+          "content": "When you put time on your side, the leverage they get on that contribution to themselves  because of the time value of money is monumental.  And there's calculators that people can play with to go see, and they never believe the  results.  Simple interest would just work like this.  You have $100, you earn 5%, you now have $105.  And then you're going to make another 5% on that $100.  Now you have $110, the next year $115, the next year $120.  So that 5% is simply being applied to your original $100.\n\n[Visual at 629.9s]: The frame displays a graph comparing simple and compounding interest. The x-axis is labeled \"Years\" ranging from 0 to 25, and the y-axis is labeled \"Money.\" A red line represents the growth of money over time, showing a gradual increase to $225 at 25 years. A hundred-dollar bill is depicted at the start of the axis. The title at the top reads \"Simple vs. Compounding Interest,\" and the logo \"izzit\" is in the bottom right corner.",
+          "metadata": {
+            "start_time": 600,
+            "timestamp": "10:00",
+            "end_time": 630,
+            "duration": 30
+          },
+          "distance": 0.7814756035804749,
+          "timestamp": "10:00"
+        },
+        {
+          "content": "And so that's why compounding carries with it just a real special force mathematically.  I think that there is really no financial literacy when people don't understand time  value of money.  Liabilities are debts you owe.  The time value of money can also work against you.  A lot of people get into financial trouble by constantly spending more than they earn.  Credit is readily available today.  That's both good and bad.  It's good because credit can enhance your ability to undertake attractive investments\n\n[Visual at 659.9s]: The video frame shows a man in a suit, seated in an office setting. He appears to be mid-sentence, gesturing with his hands. In the background, there's a screen displaying charts or data. The room has modern, professional decor, with a glass wall featuring a geometric pattern. The \"izzit.org\" logo is visible in the bottom right corner.",
+          "metadata": {
+            "end_time": 680,
+            "start_time": 650,
+            "timestamp": "10:50",
+            "duration": 30
+          },
+          "distance": 0.9604997038841248,
+          "timestamp": "10:50"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.9,
+        "temporal_score": 0.6333333333333333,
+        "final_score": 0.82,
+        "reasoning": "The AI response accurately explains the concept of compounding interest, covering the essential aspects of how interest is calculated on the accumulated amount rather than just the original principal. It also provides additional context about the time value of money and compares compounding interest with simple interest. The temporal alignment is reasonably good, with the response referencing timestamps close to the provided video time hint.",
+        "accuracy_assessment": "The response is factually accurate, correctly explaining the process of compounding interest and its effects over time.",
+        "completeness_assessment": "The response is complete, covering the main idea of compounding interest and providing additional context about its significance and comparison with simple interest.",
+        "missing_information": "None",
+        "incorrect_information": "None",
+        "strengths": "The response is clear, well-structured, and provides a comprehensive explanation of compounding interest. It also includes relevant examples and additional context about the time value of money.",
+        "weaknesses": "While the response is strong overall, it could be slightly more concise in directly addressing the query without additional context that, while useful, is not strictly necessary for understanding the basic concept of compounding interest.",
+        "score": 0.82
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 639.0,
+        "retrieved_seconds": [
+          625.0,
+          600.0,
+          650.0
+        ],
+        "retrieved_timestamps": [
+          "10:25",
+          "10:00",
+          "10:50"
+        ],
+        "timestamp_proximity_seconds": 11.0,
+        "computed_temporal_alignment_score": 0.6333333333333333
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:49:31.132063"
+      }
+    },
+    {
+      "question_id": 23,
+      "category": "combined_multimodal",
+      "difficulty": "medium",
+      "answer_type": "text",
+      "video_time_hint": "10:39",
+      "question": "What concept explains the increase in value of $100 to $111 due to interest application over time?",
+      "ground_truth": "Compounding interest",
+      "rag_response": "The concept that explains the increase in value of $100 to $111 due to interest application over time is compounding interest. At timestamp 10:25, the video explains that compounding means the interest is applied not just to the original amount but also to the accumulated interest. Initially, the $100 grows to $105 after the first year with a 5% interest rate. In the following year, the 5% interest is applied to the new total of $105, which results in a value of approximately $111. This process of applying interest to the accumulated amount is what causes the value to grow more significantly over time compared to simple interest. The video emphasizes the mathematical power of compounding interest and its importance in financial literacy.",
+      "sources_used": [
+        {
+          "content": "When you put time on your side, the leverage they get on that contribution to themselves  because of the time value of money is monumental.  And there's calculators that people can play with to go see, and they never believe the  results.  Simple interest would just work like this.  You have $100, you earn 5%, you now have $105.  And then you're going to make another 5% on that $100.  Now you have $110, the next year $115, the next year $120.  So that 5% is simply being applied to your original $100.\n\n[Visual at 629.9s]: The frame displays a graph comparing simple and compounding interest. The x-axis is labeled \"Years\" ranging from 0 to 25, and the y-axis is labeled \"Money.\" A red line represents the growth of money over time, showing a gradual increase to $225 at 25 years. A hundred-dollar bill is depicted at the start of the axis. The title at the top reads \"Simple vs. Compounding Interest,\" and the logo \"izzit\" is in the bottom right corner.",
+          "metadata": {
+            "timestamp": "10:00",
+            "end_time": 630,
+            "start_time": 600,
+            "duration": 30
+          },
+          "distance": 0.7117117643356323,
+          "timestamp": "10:00"
+        },
+        {
+          "content": "So that 5% is simply being applied to your original $100.  Compounding means that your $100 goes into $105 for the first year, but then 5% gets  applied to $105.  And let's say that number's $111, and then it gets applied to that.  So the numbers start to break apart from the original denominator of the money.  And so that's why compounding carries with it just a real special force mathematically.  I think that there is really no financial literacy when people don't understand time\n\n[Visual at 629.9s]: The frame displays a graph comparing simple and compounding interest. The x-axis is labeled \"Years\" ranging from 0 to 25, and the y-axis is labeled \"Money.\" A red line represents the growth of money over time, showing a gradual increase to $225 at 25 years. A hundred-dollar bill is depicted at the start of the axis. The title at the top reads \"Simple vs. Compounding Interest,\" and the logo \"izzit\" is in the bottom right corner.",
+          "metadata": {
+            "start_time": 625,
+            "timestamp": "10:25",
+            "end_time": 655,
+            "duration": 30
+          },
+          "distance": 0.7454556822776794,
+          "timestamp": "10:25"
+        },
+        {
+          "content": "An asset earning 3% annually will double in value in 23 years.  But an asset earning 7% will double in value every 10 years.  Investing in the stock market offers opportunities for everyone.  It makes such a difference when you can really exploit the time value of money.  When you put time on your side, the leverage they get on that contribution to themselves  because of the time value of money is monumental.  And there's calculators that people can play with to go see, and they never believe the\n\n[Visual at 599.9s]: The frame shows a man in a suit and tie speaking, gesturing with his hands, in a modern office setting. Behind him, a screen displays data and graphs. On the table to the left, an open laptop is visible. The logo “izzit.org” appears in the bottom right corner.",
+          "metadata": {
+            "start_time": 575,
+            "timestamp": "09:35",
+            "duration": 30,
+            "end_time": 605
+          },
+          "distance": 1.0403040647506714,
+          "timestamp": "09:35"
+        }
+      ],
+      "evaluation": {
+        "content_score": 1.0,
+        "temporal_score": 0.5333333333333333,
+        "final_score": 0.8733333333333333,
+        "reasoning": "The AI response accurately identifies compounding interest as the concept explaining the increase in value from $100 to $111. It provides a clear and complete explanation of how compounding interest works, including the application of interest to both the principal and accumulated interest. The response is well-structured and directly addresses the query. The temporal alignment is moderately accurate, with the AI referencing a timestamp close to the provided hint.",
+        "accuracy_assessment": "The response is factually accurate, correctly explaining the concept of compounding interest.",
+        "completeness_assessment": "The response covers all important aspects of the ground truth, including the mechanism of compounding interest and its impact on value growth.",
+        "missing_information": "None",
+        "incorrect_information": "None",
+        "strengths": "The response is accurate, complete, relevant, and clearly explains the concept of compounding interest. It also provides a practical example of how the interest is applied over time.",
+        "weaknesses": "The temporal alignment could be improved, as the referenced timestamp is slightly off from the provided hint.",
+        "score": 0.8733333333333333
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 639.0,
+        "retrieved_seconds": [
+          600.0,
+          625.0,
+          575.0
+        ],
+        "retrieved_timestamps": [
+          "10:00",
+          "10:25",
+          "09:35"
+        ],
+        "timestamp_proximity_seconds": 14.0,
+        "computed_temporal_alignment_score": 0.5333333333333333
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:49:36.237992"
+      }
+    },
+    {
+      "question_id": 24,
+      "category": "combined_multimodal",
+      "difficulty": "easy",
+      "answer_type": "text",
+      "video_time_hint": "14:39",
+      "question": "What is the first item on the Financial Literacy Checklist shown in the video?",
+      "ground_truth": "Maximize Earning Through a Budget",
+      "rag_response": "The first item on the Financial Literacy Checklist shown in the video is \"INCOME.\" This is highlighted in green on a dark board titled \"Financial Literacy Chapters,\" which is visible at the 01:15 timestamp. The board lists four items underlined as topics: INCOME, EXPENSES, ASSETS, and LIABILITY, surrounded by dollar bill elements and decorative scrollwork.",
+      "sources_used": [
+        {
+          "content": "Are they maxing out credit cards and living paycheck to paycheck?  Are they saving for unexpected expenses?  Can you be financially secure even if you don't make a lot of money?  Can ordinary folks invest in the stock market with manageable risk?  The answers to these questions are the beginning of a checklist for what we call financial  literacy.  When you talk about the checklist of things that people need to understand to be considered  financially literate, I think it delves into a number of categories.\n\n[Visual at 30.0s]: In the video frame, a person is speaking while gesturing with their hands. They are wearing a blue shirt and standing by a window. Behind them, there's a view of a bridge and green hills, indicating an outdoor urban environment. The bottom right corner has the text \"izzit.org.\"",
+          "metadata": {
+            "end_time": 55,
+            "timestamp": "00:25",
+            "duration": 30,
+            "start_time": 25
+          },
+          "distance": 0.5963180661201477,
+          "timestamp": "00:25"
+        },
+        {
+          "content": "When you talk about the checklist of things that people need to understand to be considered  financially literate, I think it delves into a number of categories.  It numbers into your basic, everyday financial living, the basics of debt and understanding  just sort of what credit card debt means, what mortgage debt means, what a car payment  means, budgeting, understanding money in, money out.  It's stuff that really sometimes can seem very basic, but clearly is not.  If you're not financially literate, then you have to worry about your spending.\n\n[Visual at 60.0s]: The video frame shows a man in a suit and tie sitting in an office setting, gesturing with his right hand. In the background, there is a screen displaying colorful charts or data, likely stock market information. The setting appears formal, with a conference table and a laptop on it. The logo \"izzit.org\" is visible in the bottom right corner.",
+          "metadata": {
+            "duration": 30,
+            "end_time": 80,
+            "start_time": 50,
+            "timestamp": "00:50"
+          },
+          "distance": 0.6592222452163696,
+          "timestamp": "00:50"
+        },
+        {
+          "content": "means, budgeting, understanding money in, money out.  It's stuff that really sometimes can seem very basic, but clearly is not.  If you're not financially literate, then you have to worry about your spending.  You have to worry if when you retire, you can meet your goals.  It all starts with income.  Income means the money you have coming in.  How do you make your money?  The law of comparative advantage comes in handy when making career choices.  Figure out what you do well and enjoy that others value highly.  I've worked very hard and built a successful business, and I don't have to worry anymore\n\n[Visual at 90.0s]: The video frame shows a dark board titled \"Financial Literacy Chapters.\" Listed on the board are four items underlined as topics: \n\n1. **INCOME** (highlighted in green)\n2. EXPENSES\n3. ASSETS\n4. LIABILITY\n\nThe design is surrounded by dollar bill elements, including decorative scrollwork and part of a pyramid with an eye.",
+          "metadata": {
+            "start_time": 75,
+            "end_time": 105,
+            "timestamp": "01:15",
+            "duration": 30
+          },
+          "distance": 0.7636645436286926,
+          "timestamp": "01:15"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.2,
+        "temporal_score": 0.0,
+        "final_score": 0.14,
+        "reasoning": "The AI response incorrectly identifies the first item on the Financial Literacy Checklist as 'INCOME' instead of 'Maximize Earning Through a Budget.' The response does not cover the correct information from the ground truth and fails to address the query accurately. Additionally, the temporal alignment is poor, as the provided timestamp is far from the video time hint.",
+        "accuracy_assessment": "The response is factually incorrect as it does not match the ground truth answer.",
+        "completeness_assessment": "The response is incomplete because it does not mention the correct first item on the checklist.",
+        "missing_information": "The correct first item 'Maximize Earning Through a Budget' is missing.",
+        "incorrect_information": "The response incorrectly states 'INCOME' as the first item.",
+        "strengths": "The response provides a detailed description of the visual elements in the video.",
+        "weaknesses": "The response fails to provide the correct information and does not align with the temporal context provided.",
+        "score": 0.14
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 879.0,
+        "retrieved_seconds": [
+          25.0,
+          50.0,
+          75.0
+        ],
+        "retrieved_timestamps": [
+          "00:25",
+          "00:50",
+          "01:15"
+        ],
+        "timestamp_proximity_seconds": 804.0,
+        "computed_temporal_alignment_score": 0.0
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:49:40.275676"
+      }
+    },
+    {
+      "question_id": 25,
+      "category": "combined_multimodal",
+      "difficulty": "easy",
+      "answer_type": "text",
+      "video_time_hint": "14:39",
+      "question": "What is one principle of financial literacy mentioned in the video?",
+      "ground_truth": "Maximize earning through a budget.",
+      "rag_response": "One principle of financial literacy mentioned in the video is the importance of constructing and executing a personal financial budget. At timestamp 02:55, the video emphasizes that many people do not know where their money goes, and it is crucial for individuals, especially young people, to understand how to construct their own financial budget. This involves recognizing fixed expenses and ensuring that their income covers these necessary costs, such as rent and car payments. The video suggests that understanding and managing these financial basics is a key aspect of financial literacy.",
+      "sources_used": [
+        {
+          "content": "Are they maxing out credit cards and living paycheck to paycheck?  Are they saving for unexpected expenses?  Can you be financially secure even if you don't make a lot of money?  Can ordinary folks invest in the stock market with manageable risk?  The answers to these questions are the beginning of a checklist for what we call financial  literacy.  When you talk about the checklist of things that people need to understand to be considered  financially literate, I think it delves into a number of categories.\n\n[Visual at 30.0s]: In the video frame, a person is speaking while gesturing with their hands. They are wearing a blue shirt and standing by a window. Behind them, there's a view of a bridge and green hills, indicating an outdoor urban environment. The bottom right corner has the text \"izzit.org.\"",
+          "metadata": {
+            "end_time": 55,
+            "start_time": 25,
+            "timestamp": "00:25",
+            "duration": 30
+          },
+          "distance": 0.7096977233886719,
+          "timestamp": "00:25"
+        },
+        {
+          "content": "When you talk about the checklist of things that people need to understand to be considered  financially literate, I think it delves into a number of categories.  It numbers into your basic, everyday financial living, the basics of debt and understanding  just sort of what credit card debt means, what mortgage debt means, what a car payment  means, budgeting, understanding money in, money out.  It's stuff that really sometimes can seem very basic, but clearly is not.  If you're not financially literate, then you have to worry about your spending.\n\n[Visual at 60.0s]: The video frame shows a man in a suit and tie sitting in an office setting, gesturing with his right hand. In the background, there is a screen displaying colorful charts or data, likely stock market information. The setting appears formal, with a conference table and a laptop on it. The logo \"izzit.org\" is visible in the bottom right corner.",
+          "metadata": {
+            "start_time": 50,
+            "timestamp": "00:50",
+            "end_time": 80,
+            "duration": 30
+          },
+          "distance": 0.7565049529075623,
+          "timestamp": "00:50"
+        },
+        {
+          "content": "Do you even know where all your money goes?  Many people don't.  If I could only teach to young people today just one financial literacy skill, a necessity  that people understand, is to construct their own financial budget and how they execute  upon that.  What I mean by this is to understand that there are fixed expenses.  They have $3,000 that comes in, and they have $2,500 of expenses.  They need that fixed expenses, the stuff they have to, your rent, your car payment, whatever\n\n[Visual at 180.0s]: At timestamp 180.0 seconds, the video frame shows a person in a red plaid shirt sitting at a table. They are holding a pen and looking at documents in front of a laptop. The right side of the frame features an image of a dollar bill, partially visible with the word “LEGACY” printed on it. The setting appears to be a home environment, with stairs and framed pictures in the background.",
+          "metadata": {
+            "timestamp": "02:55",
+            "start_time": 175,
+            "end_time": 205,
+            "duration": 30
+          },
+          "distance": 0.7627647519111633,
+          "timestamp": "02:55"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.8,
+        "temporal_score": 0.0,
+        "final_score": 0.56,
+        "reasoning": "The AI response accurately identifies budgeting as a principle of financial literacy, aligning with the ground truth. However, it does not explicitly mention 'maximizing earning,' which is part of the ground truth. The response is clear and well-structured, but the temporal alignment is poor, as the mentioned timestamp is far from the provided time hint.",
+        "accuracy_assessment": "The response is factually correct in discussing budgeting as a principle of financial literacy.",
+        "completeness_assessment": "The response covers the aspect of budgeting but misses the 'maximizing earning' part of the ground truth.",
+        "missing_information": "Maximizing earning through a budget.",
+        "incorrect_information": "None.",
+        "strengths": "The response is clear, well-structured, and accurately discusses the importance of budgeting.",
+        "weaknesses": "It lacks completeness by not mentioning 'maximizing earning' and has poor temporal alignment with the video time hint.",
+        "score": 0.56
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 879.0,
+        "retrieved_seconds": [
+          25.0,
+          50.0,
+          175.0
+        ],
+        "retrieved_timestamps": [
+          "00:25",
+          "00:50",
+          "02:55"
+        ],
+        "timestamp_proximity_seconds": 704.0,
+        "computed_temporal_alignment_score": 0.0
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:49:44.529054"
+      }
+    },
+    {
+      "question_id": 26,
+      "category": "combined_multimodal",
+      "difficulty": "easy",
+      "answer_type": "text",
+      "video_time_hint": "05:59",
+      "question": "What financial strategy is recommended to build up assets according to the video?",
+      "ground_truth": "Save to build up assets.",
+      "rag_response": "The video recommends a financial strategy that involves making savings a fixed expense to build up assets. At 05:50, it suggests setting up an automatic transfer from your checking account to your savings account, treating savings as a fixed expense. This method ensures that you are \"paying yourself first,\" which can lead to a life with minimal financial stress and anxiety. Additionally, it opens up the possibility to explore other investment accounts and helps avoid financial troubles and pitfalls. The visual at 360.0 seconds reinforces this strategy with the text \"STEP 2\" and \"Save to Build Up Assets,\" emphasizing the importance of saving as a foundational step in asset building.",
+      "sources_used": [
+        {
+          "content": "I think that has a profound impact on one's stress level, but also just their capacity  for the enjoyment of life.  If people just started with that, the layering of financial priorities in their month-to-month  cash flow planning, I think that would be an immense first step towards financial literacy.  Assets are stuff you own.  Everything from your savings account to a house to a car.  The road to building assets starts with saving.  The best reason I can offer for why even a high school student with a part-time job should\n\n[Visual at 300.0s]: The video frame features a decorative background resembling a banknote. It prominently displays the word \"ASSETS\" followed by the definition: \"Money or Property You Own That Has Value.\" Below this, there's a banner with the text \"FINANCIAL LITERACY.\" The overall design emphasizes financial themes.",
+          "metadata": {
+            "duration": 30,
+            "end_time": 305,
+            "timestamp": "04:35",
+            "start_time": 275
+          },
+          "distance": 0.9172914028167725,
+          "timestamp": "04:35"
+        },
+        {
+          "content": "But they want to make sure that the purpose of the money they're putting in is longer-term  money.  The return of the stock market's been very good over time, but there's periods of time  where it can be quite volatile.  And so that's where one's financial literacy will hopefully lead to them understanding  what instruments are good for short-term goals, what instruments are good for intermediate  goals, and then longer term.  One powerful tool in your plan is compound interest.  Albert Einstein once stated, the most powerful force in the universe is compound interest.\n\n[Visual at 509.9s]: In the video frame at 509.9 seconds, a man in a blue suit, white shirt, and glasses is speaking and using hand gestures. He is seated in a modern conference room with a laptop and a screen displaying charts in the background. The logo \"izzit.org\" is visible in the bottom right corner.",
+          "metadata": {
+            "end_time": 530,
+            "duration": 30,
+            "start_time": 500,
+            "timestamp": "08:20"
+          },
+          "distance": 0.948863685131073,
+          "timestamp": "08:20"
+        },
+        {
+          "content": "set to send from your checking account to your savings account, or just electronically  off the top.  When you make your savings a fixed expense, it has to come straight out of your checking  account.  You're paying yourself first.  When that's in place, it opens up a lot of freedom to then go do other investment accounts.  This approach will help you live a life with minimal financial stress and anxiety.  It'll help you avoid financial troubles and pitfalls.  As you build some savings, make sure to diversify your investments.\n\n[Visual at 360.0s]: The video frame shows the text \"STEP 2\" at the top in bold, with the phrase \"Save to Build Up Assets\" below it. The background has a subtle, intricate design with decorative elements in the corners, giving it a vintage or formal appearance.",
+          "metadata": {
+            "start_time": 350,
+            "timestamp": "05:50",
+            "duration": 30,
+            "end_time": 380
+          },
+          "distance": 0.9536361694335938,
+          "timestamp": "05:50"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.9,
+        "temporal_score": 0.7,
+        "final_score": 0.84,
+        "reasoning": "The AI response accurately captures the essence of the financial strategy recommended in the video, which is to save to build up assets. It provides additional context by explaining the method of treating savings as a fixed expense and mentions the concept of 'paying yourself first.' The response is clear, well-structured, and directly addresses the query. The temporal alignment is reasonably good, with the mentioned timestamp being close to the provided video time hint.",
+        "accuracy_assessment": "The response is factually accurate, as it correctly identifies the recommended strategy of saving to build up assets and provides relevant details about the method.",
+        "completeness_assessment": "The response covers all important aspects of the ground truth and adds valuable context about the method of saving.",
+        "missing_information": "None",
+        "incorrect_information": "None",
+        "strengths": "The response is clear, well-structured, and provides a comprehensive explanation of the financial strategy. It also aligns well with the temporal context provided.",
+        "weaknesses": "While the response is strong, it could be slightly more concise to focus more directly on the core recommendation without additional context.",
+        "score": 0.84
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 359.0,
+        "retrieved_seconds": [
+          275.0,
+          500.0,
+          350.0
+        ],
+        "retrieved_timestamps": [
+          "04:35",
+          "08:20",
+          "05:50"
+        ],
+        "timestamp_proximity_seconds": 9.0,
+        "computed_temporal_alignment_score": 0.7
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:49:50.022202"
+      }
+    },
+    {
+      "question_id": 27,
+      "category": "combined_multimodal",
+      "difficulty": "easy",
+      "answer_type": "text",
+      "video_time_hint": "09:39",
+      "question": "What does the graph at 09:39 compare in terms of rate of return?",
+      "ground_truth": "The graph compares a 3% rate of return to a 7% rate of return over 23 years.",
+      "rag_response": "The graph at 09:39 (which corresponds to the visual at 629.9s) compares the growth of money over time using simple interest versus compounding interest. The x-axis is labeled \"Years,\" ranging from 0 to 25, and the y-axis is labeled \"Money.\" A red line represents the growth of money over time, showing a gradual increase to $225 at 25 years. This visual is part of the explanation at 10:00, where the video discusses how simple interest works, illustrating that a 5% interest applied annually to an original $100 results in a linear increase, reaching $225 over 25 years. The title of the graph is \"Simple vs. Compounding Interest,\" highlighting the comparison between these two types of interest. The logo \"izzit\" is visible in the bottom right corner of the frame.",
+      "sources_used": [
+        {
+          "content": "age 50 and starting to save at age 25 can be hundreds of thousands of dollars.  And that's just simply for the benefit of time and allowing that money to work for them  for a greater period of time.  Even with all of the recessions and expansions of recent and distant past, diversified stockholdings  have earned about a 7% real annual rate of return.  Rate of return is extremely important.  An asset earning 3% annually will double in value in 23 years.\n\n[Visual at 569.9s]: The frame shows a person in a suit interacting with a futuristic, transparent tablet. Overlaying the scene is a digital graph with a white line trending upwards and bar graphs indicating growth. Red data points are connected with lines throughout the graph. The horizontal axis has labels for different time periods, and the vertical axis is marked with numerical values. In the corner, the logo \"izzit.org\" is visible. The background is dark with a sleek, technological aesthetic.",
+          "metadata": {
+            "duration": 30,
+            "start_time": 550,
+            "timestamp": "09:10",
+            "end_time": 580
+          },
+          "distance": 1.0090417861938477,
+          "timestamp": "09:10"
+        },
+        {
+          "content": "An asset earning 3% annually will double in value in 23 years.  But an asset earning 7% will double in value every 10 years.  Investing in the stock market offers opportunities for everyone.  It makes such a difference when you can really exploit the time value of money.  When you put time on your side, the leverage they get on that contribution to themselves  because of the time value of money is monumental.  And there's calculators that people can play with to go see, and they never believe the\n\n[Visual at 599.9s]: The frame shows a man in a suit and tie speaking, gesturing with his hands, in a modern office setting. Behind him, a screen displays data and graphs. On the table to the left, an open laptop is visible. The logo “izzit.org” appears in the bottom right corner.",
+          "metadata": {
+            "timestamp": "09:35",
+            "start_time": 575,
+            "duration": 30,
+            "end_time": 605
+          },
+          "distance": 1.0546584129333496,
+          "timestamp": "09:35"
+        },
+        {
+          "content": "When you put time on your side, the leverage they get on that contribution to themselves  because of the time value of money is monumental.  And there's calculators that people can play with to go see, and they never believe the  results.  Simple interest would just work like this.  You have $100, you earn 5%, you now have $105.  And then you're going to make another 5% on that $100.  Now you have $110, the next year $115, the next year $120.  So that 5% is simply being applied to your original $100.\n\n[Visual at 629.9s]: The frame displays a graph comparing simple and compounding interest. The x-axis is labeled \"Years\" ranging from 0 to 25, and the y-axis is labeled \"Money.\" A red line represents the growth of money over time, showing a gradual increase to $225 at 25 years. A hundred-dollar bill is depicted at the start of the axis. The title at the top reads \"Simple vs. Compounding Interest,\" and the logo \"izzit\" is in the bottom right corner.",
+          "metadata": {
+            "end_time": 630,
+            "duration": 30,
+            "timestamp": "10:00",
+            "start_time": 600
+          },
+          "distance": 1.1047824621200562,
+          "timestamp": "10:00"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.4,
+        "temporal_score": 0.8666666666666667,
+        "final_score": 0.5466666666666666,
+        "reasoning": "The AI response does not accurately describe the graph's comparison of rates of return. It incorrectly focuses on simple versus compounding interest rather than the specific rates of 3% and 7% over 23 years. While the temporal alignment is strong, the content lacks accuracy and completeness.",
+        "accuracy_assessment": "The response inaccurately describes the graph's content, focusing on simple versus compounding interest instead of the specific rates of return.",
+        "completeness_assessment": "The response fails to mention the comparison of 3% and 7% rates of return over 23 years, which is crucial information from the ground truth.",
+        "missing_information": "Comparison of 3% and 7% rates of return over 23 years.",
+        "incorrect_information": "The focus on simple versus compounding interest and the specific details about a 5% interest rate and $225 over 25 years.",
+        "strengths": "The response provides a clear description of the graph's visual elements and aligns well temporally with the video.",
+        "weaknesses": "The response misinterprets the graph's main comparison, lacks key details from the ground truth, and includes incorrect information about interest rates and growth.",
+        "score": 0.5466666666666666
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 579.0,
+        "retrieved_seconds": [
+          550.0,
+          575.0,
+          600.0
+        ],
+        "retrieved_timestamps": [
+          "09:10",
+          "09:35",
+          "10:00"
+        ],
+        "timestamp_proximity_seconds": 4.0,
+        "computed_temporal_alignment_score": 0.8666666666666667
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:49:55.992593"
+      }
+    },
+    {
+      "question_id": 28,
+      "category": "combined_multimodal",
+      "difficulty": "medium",
+      "answer_type": "text",
+      "video_time_hint": "04:39",
+      "question": "What is the first step towards financial literacy according to the video?",
+      "ground_truth": "Maximize earning through a budget.",
+      "rag_response": "The first step towards financial literacy, according to the video, involves understanding and constructing a personal financial budget. At 02:55, the video emphasizes the importance of knowing where your money goes and suggests that a crucial financial literacy skill is to construct and execute a financial budget. This involves understanding fixed expenses and managing income and expenses effectively.",
+      "sources_used": [
+        {
+          "content": "Are they maxing out credit cards and living paycheck to paycheck?  Are they saving for unexpected expenses?  Can you be financially secure even if you don't make a lot of money?  Can ordinary folks invest in the stock market with manageable risk?  The answers to these questions are the beginning of a checklist for what we call financial  literacy.  When you talk about the checklist of things that people need to understand to be considered  financially literate, I think it delves into a number of categories.\n\n[Visual at 30.0s]: In the video frame, a person is speaking while gesturing with their hands. They are wearing a blue shirt and standing by a window. Behind them, there's a view of a bridge and green hills, indicating an outdoor urban environment. The bottom right corner has the text \"izzit.org.\"",
+          "metadata": {
+            "timestamp": "00:25",
+            "duration": 30,
+            "start_time": 25,
+            "end_time": 55
+          },
+          "distance": 0.6261448860168457,
+          "timestamp": "00:25"
+        },
+        {
+          "content": "When you talk about the checklist of things that people need to understand to be considered  financially literate, I think it delves into a number of categories.  It numbers into your basic, everyday financial living, the basics of debt and understanding  just sort of what credit card debt means, what mortgage debt means, what a car payment  means, budgeting, understanding money in, money out.  It's stuff that really sometimes can seem very basic, but clearly is not.  If you're not financially literate, then you have to worry about your spending.\n\n[Visual at 60.0s]: The video frame shows a man in a suit and tie sitting in an office setting, gesturing with his right hand. In the background, there is a screen displaying colorful charts or data, likely stock market information. The setting appears formal, with a conference table and a laptop on it. The logo \"izzit.org\" is visible in the bottom right corner.",
+          "metadata": {
+            "duration": 30,
+            "start_time": 50,
+            "end_time": 80,
+            "timestamp": "00:50"
+          },
+          "distance": 0.7106738090515137,
+          "timestamp": "00:50"
+        },
+        {
+          "content": "Do you even know where all your money goes?  Many people don't.  If I could only teach to young people today just one financial literacy skill, a necessity  that people understand, is to construct their own financial budget and how they execute  upon that.  What I mean by this is to understand that there are fixed expenses.  They have $3,000 that comes in, and they have $2,500 of expenses.  They need that fixed expenses, the stuff they have to, your rent, your car payment, whatever\n\n[Visual at 180.0s]: At timestamp 180.0 seconds, the video frame shows a person in a red plaid shirt sitting at a table. They are holding a pen and looking at documents in front of a laptop. The right side of the frame features an image of a dollar bill, partially visible with the word “LEGACY” printed on it. The setting appears to be a home environment, with stairs and framed pictures in the background.",
+          "metadata": {
+            "duration": 30,
+            "end_time": 205,
+            "start_time": 175,
+            "timestamp": "02:55"
+          },
+          "distance": 0.728813648223877,
+          "timestamp": "02:55"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.8,
+        "temporal_score": 0.0,
+        "final_score": 0.56,
+        "reasoning": "The AI response accurately identifies the construction of a personal financial budget as a key step towards financial literacy, which aligns with the ground truth. However, it does not explicitly mention 'maximize earning' as part of the first step, which is a crucial aspect of the ground truth. The temporal alignment is poor, as the response references a timestamp significantly earlier than the provided video time hint.",
+        "accuracy_assessment": "The response is factually correct in terms of emphasizing the importance of budgeting for financial literacy.",
+        "completeness_assessment": "The response partially covers the ground truth by focusing on budgeting but omits the aspect of maximizing earnings.",
+        "missing_information": "Maximize earning through a budget.",
+        "incorrect_information": "None",
+        "strengths": "The response clearly explains the importance of budgeting and provides a timestamp where this is discussed in the video.",
+        "weaknesses": "The response lacks mention of maximizing earnings, which is part of the ground truth. Additionally, the temporal alignment is poor, as the timestamp provided does not match the video time hint.",
+        "score": 0.56
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 279.0,
+        "retrieved_seconds": [
+          25.0,
+          50.0,
+          175.0
+        ],
+        "retrieved_timestamps": [
+          "00:25",
+          "00:50",
+          "02:55"
+        ],
+        "timestamp_proximity_seconds": 104.0,
+        "computed_temporal_alignment_score": 0.0
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:50:04.455262"
+      }
+    },
+    {
+      "question_id": 29,
+      "category": "combined_multimodal",
+      "difficulty": "easy",
+      "answer_type": "text",
+      "video_time_hint": "04:59",
+      "question": "What is the initial step recommended for building assets according to the video?",
+      "ground_truth": "Start saving regularly.",
+      "rag_response": "The initial step recommended for building assets according to the video is to start with saving. At 05:00, the video emphasizes the importance of forming the habit of saving, even for high school students with part-time jobs. It suggests starting with small amounts, like $5 or $10 a week, to prepare for unexpected expenditures such as car repairs or a stolen cell phone. This foundational step is crucial for developing financial literacy and building assets over time.",
+      "sources_used": [
+        {
+          "content": "I think that has a profound impact on one's stress level, but also just their capacity  for the enjoyment of life.  If people just started with that, the layering of financial priorities in their month-to-month  cash flow planning, I think that would be an immense first step towards financial literacy.  Assets are stuff you own.  Everything from your savings account to a house to a car.  The road to building assets starts with saving.  The best reason I can offer for why even a high school student with a part-time job should\n\n[Visual at 300.0s]: The video frame features a decorative background resembling a banknote. It prominently displays the word \"ASSETS\" followed by the definition: \"Money or Property You Own That Has Value.\" Below this, there's a banner with the text \"FINANCIAL LITERACY.\" The overall design emphasizes financial themes.",
+          "metadata": {
+            "end_time": 305,
+            "timestamp": "04:35",
+            "start_time": 275,
+            "duration": 30
+          },
+          "distance": 0.9130375385284424,
+          "timestamp": "04:35"
+        },
+        {
+          "content": "The road to building assets starts with saving.  The best reason I can offer for why even a high school student with a part-time job should  start saving to some degree is just the habit.  It's habit forming.  I believe that there is something to be said for the merit of just getting in the practice  of putting aside $5 a week, $10 a week, whatever the number may be.  Save regularly for unexpected expenditures.  You know that your car will need a repair.  Your cell phone may get stolen, and you may fall ill.\n\n[Visual at 330.0s]: A person wearing a hoodie and glasses is sitting down and using a smartphone. They are in front of a desk with multiple monitors displaying green text and graphics. There are two speakers positioned on either side of the monitors. The environment suggests a tech or hacker theme. The \"izzit.org\" logo appears in the bottom right corner.",
+          "metadata": {
+            "end_time": 330,
+            "timestamp": "05:00",
+            "duration": 30,
+            "start_time": 300
+          },
+          "distance": 0.9780310392379761,
+          "timestamp": "05:00"
+        },
+        {
+          "content": "set to send from your checking account to your savings account, or just electronically  off the top.  When you make your savings a fixed expense, it has to come straight out of your checking  account.  You're paying yourself first.  When that's in place, it opens up a lot of freedom to then go do other investment accounts.  This approach will help you live a life with minimal financial stress and anxiety.  It'll help you avoid financial troubles and pitfalls.  As you build some savings, make sure to diversify your investments.\n\n[Visual at 360.0s]: The video frame shows the text \"STEP 2\" at the top in bold, with the phrase \"Save to Build Up Assets\" below it. The background has a subtle, intricate design with decorative elements in the corners, giving it a vintage or formal appearance.",
+          "metadata": {
+            "start_time": 350,
+            "end_time": 380,
+            "timestamp": "05:50",
+            "duration": 30
+          },
+          "distance": 1.0603244304656982,
+          "timestamp": "05:50"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.9,
+        "temporal_score": 0.9666666666666667,
+        "final_score": 0.926,
+        "reasoning": "The AI response accurately identifies the initial step of building assets as starting with saving, which aligns with the ground truth. It provides additional context about the importance of saving and suggests practical amounts to start with, enhancing the completeness of the response. The temporal alignment is excellent, as the response's timestamp closely matches the video time hint.",
+        "accuracy_assessment": "The response is factually accurate, correctly identifying the initial step as saving.",
+        "completeness_assessment": "The response covers the main point of starting with saving and adds useful context about the importance and practical steps, making it more complete than the ground truth.",
+        "missing_information": "None",
+        "incorrect_information": "None",
+        "strengths": "The response is clear, well-structured, and provides additional context that enhances understanding. It aligns well with the temporal hint provided.",
+        "weaknesses": "While the response is comprehensive, it could be slightly more concise to focus more directly on the initial step without additional context.",
+        "score": 0.926
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 299.0,
+        "retrieved_seconds": [
+          275.0,
+          300.0,
+          350.0
+        ],
+        "retrieved_timestamps": [
+          "04:35",
+          "05:00",
+          "05:50"
+        ],
+        "timestamp_proximity_seconds": 1.0,
+        "computed_temporal_alignment_score": 0.9666666666666667
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:50:09.614281"
+      }
+    },
+    {
+      "question_id": 30,
+      "category": "combined_multimodal",
+      "difficulty": "medium",
+      "answer_type": "text",
+      "video_time_hint": "07:39",
+      "question": "What is the key difference between mutual funds and index funds as mentioned in the video?",
+      "ground_truth": "Mutual funds are professionally managed portfolios of various stocks, while index funds are managed to match the performance of a specific group of companies.",
+      "rag_response": "The key difference between mutual funds and index funds, as mentioned in the video, is in how they are managed and what they aim to achieve. At 07:05, the video explains that a mutual fund is a professionally managed investment portfolio that pools money from various investors to diversify their investments. This means that mutual funds are actively managed by professionals who make decisions about which stocks or bonds to buy and sell.\n\nIn contrast, at 07:30, the video describes index funds or exchange-traded funds (ETFs) as being managed to match the performance of a particular group of companies. Instead of actively picking individual stocks, index funds aim to replicate the performance of a specific index, such as a group of tech companies or consumer goods companies. This means they are passively managed to track the overall performance of the market segment they represent.\n\nTherefore, the key difference lies in the management style: mutual funds are actively managed, while index funds are passively managed to mirror a specific index.",
+      "sources_used": [
+        {
+          "content": "an index fund or an ETF or a mutual fund because they are getting broad exposure to many different  companies instead of just buying one position.  What's all this talk of index funds and mutual funds?  A mutual fund is a professionally managed investment portfolio that pulls money from  all sorts of investors like you who are looking to diversify their investments.  It's the easiest way to ensure you aren't putting all those eggs in one basket.  Index funds or exchange-traded funds, ETFs, are similar except that they are managed to\n\n[Visual at 449.9s]: The video frame shows a close-up of a hand holding a pen, pointing at a line graph. The graph features fluctuating data with a blue shaded area. The x-axis includes months from March to December, while the y-axis is marked with numerical values. The bottom right corner displays the logo \"izzit\" with \"ORG\" beneath it.",
+          "metadata": {
+            "duration": 30,
+            "start_time": 425,
+            "end_time": 455,
+            "timestamp": "07:05"
+          },
+          "distance": 0.766912043094635,
+          "timestamp": "07:05"
+        },
+        {
+          "content": "It's the easiest way to ensure you aren't putting all those eggs in one basket.  Index funds or exchange-traded funds, ETFs, are similar except that they are managed to  match the performance of a particular group of companies, say, a group of tech companies  or a group of consumer goods companies.  Instead of picking individual stocks, I want to own Apple and I want to own Nike, they  might just buy an index that includes a whole basket of these companies together.  There's all kinds of different indexes and therefore index funds out there.\n\n[Visual at 479.9s]: The video frame shows a digital stock market ticker board. It displays various stock names, numbers, and percentages in red, green, and white fonts. The data includes stock symbols, values, and percentage changes. Green indicates positive changes, whereas red indicates negative changes. The overall design is typical of financial information displays in trading environments.",
+          "metadata": {
+            "duration": 30,
+            "start_time": 450,
+            "timestamp": "07:30",
+            "end_time": 480
+          },
+          "distance": 0.9603669047355652,
+          "timestamp": "07:30"
+        },
+        {
+          "content": "might just buy an index that includes a whole basket of these companies together.  There's all kinds of different indexes and therefore index funds out there.  The most common might be the S&P 500, representing sort of 500 major publicly traded U.S. companies.  With diversification, you can take comfort in knowing that when the value of one asset  is down, others will likely be up.  But they want to make sure that the purpose of the money they're putting in is longer-term  money.  The return of the stock market's been very good over time, but there's periods of time\n\n[Visual at 479.9s]: The video frame shows a digital stock market ticker board. It displays various stock names, numbers, and percentages in red, green, and white fonts. The data includes stock symbols, values, and percentage changes. Green indicates positive changes, whereas red indicates negative changes. The overall design is typical of financial information displays in trading environments.",
+          "metadata": {
+            "timestamp": "07:55",
+            "start_time": 475,
+            "end_time": 505,
+            "duration": 30
+          },
+          "distance": 1.1252440214157104,
+          "timestamp": "07:55"
+        }
+      ],
+      "evaluation": {
+        "content_score": 0.9,
+        "temporal_score": 0.7,
+        "final_score": 0.84,
+        "reasoning": "The AI response accurately describes the key difference between mutual funds and index funds, aligning well with the ground truth. It clearly explains the management styles and objectives of both types of funds. The temporal alignment is reasonably close to the provided video time hint, contributing to a good overall score.",
+        "accuracy_assessment": "The response is factually accurate, correctly identifying mutual funds as actively managed and index funds as passively managed to track a specific index.",
+        "completeness_assessment": "The response covers all important aspects of the ground truth, including the management style and objectives of both mutual and index funds.",
+        "missing_information": "None",
+        "incorrect_information": "None",
+        "strengths": "The response is clear, well-structured, and directly addresses the query. It provides a detailed explanation of the management styles and objectives of both mutual and index funds.",
+        "weaknesses": "The response could be slightly improved by explicitly mentioning that index funds are a type of mutual fund, which might add clarity for some audiences.",
+        "score": 0.84
+      },
+      "temporal_evaluation": {
+        "hint_seconds": 459.0,
+        "retrieved_seconds": [
+          425.0,
+          450.0,
+          475.0
+        ],
+        "retrieved_timestamps": [
+          "07:05",
+          "07:30",
+          "07:55"
+        ],
+        "timestamp_proximity_seconds": 9.0,
+        "computed_temporal_alignment_score": 0.7
+      },
+      "query_metadata": {
+        "timestamp": "2025-08-08T21:50:16.124217"
+      }
+    }
+  ],
+  "summary_statistics": {
+    "overall_performance": {
+      "mean_score": 0.690622222222222,
+      "median_score": 0.741,
+      "std_score": 0.22196996348911271,
+      "min_score": 0.14,
+      "max_score": 0.9866666666666667,
+      "questions_above_08": 14,
+      "questions_above_06": 21,
+      "questions_below_04": 4
+    },
+    "category_performance": {
+      "combined_multimodal": {
+        "mean_score": 0.6937692307692307,
+        "question_count": 26,
+        "best_score": 0.94,
+        "worst_score": 0.14
+      },
+      "audio_content": {
+        "mean_score": 0.6701666666666667,
+        "question_count": 4,
+        "best_score": 0.9866666666666667,
+        "worst_score": 0.14
+      }
+    },
+    "difficulty_analysis": {
+      "medium": {
+        "mean_score": 0.6839999999999999,
+        "question_count": 19
+      },
+      "easy": {
+        "mean_score": 0.702060606060606,
+        "question_count": 11
+      }
+    },
+    "answer_type_analysis": {
+      "descriptive": {
+        "mean_score": 0.6833333333333333,
+        "question_count": 1
+      },
+      "text": {
+        "mean_score": 0.6635873015873016,
+        "question_count": 21
+      },
+      "short_answer": {
+        "mean_score": 0.7669999999999999,
+        "question_count": 2
+      },
+      "direct": {
+        "mean_score": 0.75,
+        "question_count": 2
+      },
+      "factual": {
+        "mean_score": 0.776,
+        "question_count": 1
+      },
+      "explanatory": {
+        "mean_score": 0.82,
+        "question_count": 1
+      },
+      "open-ended": {
+        "mean_score": 0.63,
+        "question_count": 1
+      },
+      "list": {
+        "mean_score": 0.84,
+        "question_count": 1
+      }
+    }
+  }
+}
