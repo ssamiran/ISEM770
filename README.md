@@ -31,6 +31,25 @@ python -m pip install --upgrade pip setuptools wheel
 pip install -r requirements.txt
 ```
 
+#### Quick setup using script (alternative)
+
+You can automate the above steps with the provided shell script:
+
+```bash
+# From the project root
+chmod +x setup_venv.sh
+./setup_venv.sh
+
+# To keep the environment active in your current shell
+source .venv/bin/activate
+```
+
+Options:
+- `-p, --python PATH_OR_CMD`: Python interpreter (default: `python3`)
+- `-r, --requirements PATH`: Path to a requirements file (default: `requirements.txt`)
+- `-v, --venv DIR`: Virtual environment directory (default: `.venv`)
+- `-f, --force`: Recreate the virtual environment if it exists
+
 ### Run the Streamlit app
 
 ```bash

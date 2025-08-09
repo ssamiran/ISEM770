@@ -7,7 +7,7 @@ chromadb>=0.4.24,<0.5
 
 # Video & audio processing
 opencv-python
-numpy
+numpy<2.0
 yt-dlp
 ffmpeg-python
 

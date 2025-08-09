@@ -41,15 +41,28 @@ except ImportError:
 
 
 class VideoRAGSystem:
-    def __init__(self, openai_api_key: str):
-        """Initialize the Video RAG System"""
+    def __init__(
+        self,
+        openai_api_key: str,
+        persist_path: Optional[str] = None,
+        collection_name: str = "video_rag",
+    ):
+        """Initialize the Video RAG System.
+
+        Args:
+            openai_api_key: OpenAI API key.
+            persist_path: If provided, use a persistent Chroma client at this path; otherwise use in-memory/default client.
+            collection_name: Name of the ChromaDB collection to use for storing video chunks.
+        """
         self.client = OpenAI(api_key=openai_api_key)
         self.whisper_model = None
         self.embedding_model = None
         self.chroma_client = None
         self.collection = None
         self.temp_dir = None
-        
+        self.persist_path = persist_path
+        self.collection_name = collection_name
+
         print("🚀 Initializing Video RAG System...")
         self._setup_models()
         self._setup_vector_store()
@@ -62,20 +75,28 @@ class VideoRAGSystem:
         self.embedding_model = "text-embedding-3-small"
         
     def _setup_vector_store(self):
-        """Initialize ChromaDB vector store"""
+        """Initialize ChromaDB vector store."""
         print("🗄️  Setting up vector store...")
-        self.chroma_client = chromadb.Client()
-        
+        try:
+            if self.persist_path:
+                print(f"   📦 Using persistent Chroma store at: {self.persist_path}")
+                self.chroma_client = chromadb.PersistentClient(path=self.persist_path)
+            else:
+                self.chroma_client = chromadb.Client()
+        except Exception as e:
+            print(f"❌ Failed to initialize Chroma client: {e}")
+            raise
+
         # Create or get collection
         try:
-            self.collection = self.chroma_client.get_collection("video_rag")
-            print("📚 Using existing collection")
-        except:
+            self.collection = self.chroma_client.get_collection(self.collection_name)
+            print(f"📚 Using existing collection '{self.collection_name}'")
+        except Exception:
             self.collection = self.chroma_client.create_collection(
-                name="video_rag",
+                name=self.collection_name,
                 metadata={"description": "Video RAG temporal chunks"}
             )
-            print("📚 Created new collection")
+            print(f"📚 Created new collection '{self.collection_name}'")
     
     def download_youtube_video(self, url: str) -> str:
         """Download YouTube video and return local path"""
@@ -422,12 +443,12 @@ class VideoRAGSystem:
         
         # Clear existing collection
         try:
-            self.chroma_client.delete_collection("video_rag")
+            self.chroma_client.delete_collection(self.collection_name)
         except:
             pass
         
         self.collection = self.chroma_client.create_collection(
-            name="video_rag",
+            name=self.collection_name,
             metadata={"description": "Video RAG temporal chunks"}
         )
         
@@ -463,7 +484,7 @@ class VideoRAGSystem:
             return
         
         # Store in ChromaDB
-        print("   ⏳ Inserting documents into ChromaDB collection 'video_rag'...")
+        print(f"   ⏳ Inserting documents into ChromaDB collection '{self.collection_name}'...")
         self.collection.add(
             documents=documents,
             embeddings=embeddings,
@@ -582,8 +603,21 @@ Please provide a detailed answer with timestamp references."""
         except Exception as e:
             return f"Error generating response: {e}"
     
-    def process_video(self, video_input: str) -> bool:
-        """Main processing pipeline"""
+    def process_video(
+        self,
+        video_input: str,
+        frame_interval: int = 30,
+        chunk_duration: int = 30,
+        overlap: int = 5,
+    ) -> bool:
+        """Main processing pipeline.
+
+        Args:
+            video_input: YouTube URL or local file path.
+            frame_interval: Seconds between extracted key frames.
+            chunk_duration: Seconds per temporal chunk.
+            overlap: Seconds of overlap between consecutive chunks.
+        """
         print("🎬 Starting video processing pipeline...")
         start_time = time.time()
         
@@ -614,11 +648,16 @@ Please provide a detailed answer with timestamp references."""
             
             # Step 3: Extract key frames
             print("➡️  Step 3/5: Extracting key frames...")
-            frames = self.extract_key_frames(video_path, interval=30)
+            frames = self.extract_key_frames(video_path, interval=frame_interval)
             
             # Step 4: Create temporal chunks
             print("➡️  Step 4/5: Creating temporal chunks...")
-            chunks = self.create_temporal_chunks(transcription, frames)
+            chunks = self.create_temporal_chunks(
+                transcription,
+                frames,
+                chunk_duration=chunk_duration,
+                overlap=overlap,
+            )
             
             # Step 5: Store in vector database
             print("➡️  Step 5/5: Storing chunks in vector database...")
